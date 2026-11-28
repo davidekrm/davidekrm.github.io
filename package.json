@@ -1,0 +1,17 @@
+{
+  "name": "davidekrm-sito",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Sito personale e hub creator di davidekrm",
+  "type": "module",
+  "scripts": {
+    "videos": "node scripts/update-videos.mjs",
+    "stats": "node scripts/update-stats.mjs",
+    "update": "node scripts/update-videos.mjs && node scripts/update-stats.mjs",
+    "start": "npx --yes http-server -p 5500 -c-1",
+    "dev": "npm run update && npm start"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

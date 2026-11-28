@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>davidekrm — calcio, storie animate 2D, motori e servizi per creator</title>
+  <meta name="description" content="davidekrm: storie e curiosità animate in 2D, calcio raccontato e analizzato, vlog e motori. Animazioni, montaggio e grafiche su commissione." />
+  <meta name="theme-color" content="#0a0a0b" />
+
+  <meta property="og:title" content="davidekrm" />
+  <meta property="og:description" content="Calcio, storie animate 2D, motori e vlog. Animazioni, montaggio e grafiche su commissione." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logo-davidekrm.png" />
+  <!-- SEGNAPOSTO: quando avrai un dominio, usa l'URL completo: https://[TUO-DOMINIO]/ -->
+  <!-- <meta property="og:url" content="https://[TUO-DOMINIO]/" /> -->
+
+  <link rel="icon" type="image/png" href="assets/logo-davidekrm.png" />
+  <link rel="apple-touch-icon" href="assets/logo-davidekrm.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://i.ytimg.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="davidekrm, torna all'inizio">
+        <img class="logo-mark" src="assets/logo-davidekrm.png" alt="" width="38" height="38" />
+        <span class="logo-word" aria-hidden="true">DAVIDE<i class="logo-dash"></i>KRM</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="sr-only">Apri il menu</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigazione principale">
+        <ul>
+          <li><a href="#video">Video</a></li>
+          <li><a href="#servizi">Servizi</a></li>
+          <li><a href="#approccio">Chi sono</a></li>
+          <li><a href="#canali">Canali</a></li>
+          <li><a href="#contatti">Contatti</a></li>
+        </ul>
+        <a class="btn btn-small btn-accent" href="https://www.youtube.com/@davidekrm?sub_confirmation=1" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-yt" /></svg>
+          Iscriviti
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker"><span class="dot" aria-hidden="true"></span> Calcio · Animazione 2D · Motori</p>
+
+          <h1 class="hero-title">
+            <span class="line"><span>Storie che</span></span>
+            <span class="line"><span>si guardano</span></span>
+            <span class="line"><span><em>fino alla fine</em><i class="title-dash" aria-hidden="true"></i></span></span>
+          </h1>
+
+          <p class="hero-lead">
+            Curiosità animate in 2D, calcio raccontato bene, motori e vita vera.
+            Ritmo alto, zero riempitivi.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-accent btn-lg" href="https://www.youtube.com/@davidekrm" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-yt" /></svg>
+              Guarda su YouTube
+            </a>
+            <a class="btn-icon" href="https://www.tiktok.com/@davidekrm" target="_blank" rel="noopener" aria-label="TikTok @davidekrm">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tt" /></svg>
+            </a>
+            <a class="btn-icon" href="https://www.instagram.com/davidekrm_/" target="_blank" rel="noopener" aria-label="Instagram @davidekrm_">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig" /></svg>
+            </a>
+            <a class="link-arrow" href="#servizi">Lavora con me <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <!-- Composizione con l'ultimo video e l'ultimo short (riempita da script.js).
+             Senza dati resta il logo. -->
+        <div class="hero-media" data-hero-media>
+          <div class="hm-fallback">
+            <img src="assets/logo-davidekrm.png" alt="Logo davidekrm" width="414" height="415" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Numeri: da data/stats.js. Le voci senza valore non vengono mostrate. -->
+      <div class="container">
+        <div class="stats" data-stats aria-label="Numeri del canale"></div>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>Storie animate</span><span>Calcio</span><span>Analisi</span><span>Curiosità</span><span>Motori</span><span>Vlog</span><span>Dietro le quinte</span>
+          <span>Storie animate</span><span>Calcio</span><span>Analisi</span><span>Curiosità</span><span>Motori</span><span>Vlog</span><span>Dietro le quinte</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ IN EVIDENZA ============
+         Contenuti da data/featured.js (manuali) o, in automatico, i più visti. -->
+    <section class="section featured" id="evidenza">
+      <div class="container">
+        <header class="section-head">
+          <p class="mono-label">01 — In evidenza</p>
+          <h2 class="section-title reveal">Se inizi da qui,<br /><em>non ti fermi più.</em></h2>
+        </header>
+        <div class="feat-grid" data-featured></div>
+      </div>
+    </section>
+
+    <!-- ============ VIDEO ============
+         Contenuti da data/videos.js (scripts/update-videos.mjs). -->
+    <section class="section videos" id="video">
+      <div class="container">
+        <header class="section-head">
+          <p class="mono-label">02 — Ultime uscite</p>
+          <div class="videos-head">
+            <h2 class="section-title reveal">Appena usciti<i class="title-dash" aria-hidden="true"></i></h2>
+
+            <div class="tabs" role="tablist" aria-label="Tipo di contenuto">
+              <span class="tab-indicator" aria-hidden="true"></span>
+              <button class="tab" role="tab" id="tab-video" aria-controls="panel-video" aria-selected="true">
+                Video <span class="tab-count" data-count="videos"></span>
+              </button>
+              <button class="tab" role="tab" id="tab-short" aria-controls="panel-short" aria-selected="false" tabindex="-1">
+                Short <span class="tab-count" data-count="shorts"></span>
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <div class="video-panel" role="tabpanel" id="panel-video" aria-labelledby="tab-video">
+          <p class="panel-desc">Formati lunghi: storie, analisi e approfondimenti.</p>
+          <div class="video-grid" data-list="videos"></div>
+        </div>
+
+        <div class="video-panel" role="tabpanel" id="panel-short" aria-labelledby="tab-short" hidden>
+          <p class="panel-desc">Animazioni 2D, curiosità e clip brevi.</p>
+          <div class="short-grid" data-list="shorts"></div>
+        </div>
+
+        <div class="videos-foot">
+          <p class="mono-label" id="videos-updated"></p>
+          <div class="videos-foot-actions">
+            <button class="btn btn-ghost" type="button" id="videos-more" hidden>Mostra altri</button>
+            <a class="btn btn-accent" href="https://www.youtube.com/@davidekrm/videos" target="_blank" rel="noopener" id="videos-all">
+              Tutto su YouTube <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIZI & COMMISSIONI ============
+         Le schede arrivano da data/services.js: modifica lì testi, voci e prezzi. -->
+    <section class="section services" id="servizi">
+      <div class="container">
+        <header class="section-head">
+          <p class="mono-label">03 — Servizi &amp; commissioni</p>
+          <div>
+            <h2 class="section-title reveal">Il mio lavoro,<br /><em>per i tuoi contenuti.</em></h2>
+            <p class="section-intro reveal">
+              Animazioni, montaggio e grafiche su commissione, per creator, pagine e brand.
+              Mi dici cosa ti serve, ti rispondo con una proposta chiara: cosa faccio, in quanto tempo e a che prezzo.
+            </p>
+          </div>
+        </header>
+
+        <div class="service-grid" data-services></div>
+
+        <ol class="steps">
+          <li class="reveal">
+            <span class="step-num">1</span>
+            <div><h3>Mi scrivi</h3><p>Cosa ti serve, per quale piattaforma, eventuali esempi che ti piacciono.</p></div>
+          </li>
+          <li class="reveal">
+            <span class="step-num">2</span>
+            <div><h3>Ricevi la proposta</h3><p>Prezzo, tempi e numero di revisioni, messi per iscritto prima di partire.</p></div>
+          </li>
+          <li class="reveal">
+            <span class="step-num">3</span>
+            <div><h3>Consegna</h3><p>File pronti da pubblicare, nei formati che ti servono.</p></div>
+          </li>
+        </ol>
+
+        <div class="mail-bar reveal">
+          <div class="mail-bar-copy">
+            <p class="mono-label">Richieste e preventivi</p>
+            <p class="mail-bar-address">davidekrmcollab@gmail.com</p>
+          </div>
+          <div class="mail-bar-actions">
+            <button class="btn btn-ghost" type="button" data-copy-email="davidekrmcollab@gmail.com">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy" /></svg>
+              <span data-copy-label>Copia indirizzo</span>
+            </button>
+            <a class="btn btn-accent" href="mailto:davidekrmcollab@gmail.com?subject=Richiesta%20preventivo%20%E2%80%94%20davidekrm">
+              Chiedi un preventivo <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CHI SONO / APPROCCIO ============ -->
+    <section class="section approach" id="approccio">
+      <div class="container">
+        <header class="section-head">
+          <p class="mono-label">04 — Chi sono</p>
+          <h2 class="section-title reveal">Come lavoro<br /><em>su ogni video.</em></h2>
+        </header>
+
+        <div class="approach-grid">
+          <div class="approach-bio reveal">
+            <!-- SEGNAPOSTO (facoltativo): aggiungi una riga personale — da dove vieni, da quando crei contenuti. -->
+            <p class="lead">
+              Mi piace capire come funzionano le cose e poi raccontarle in modo che
+              arrivino subito. Che sia una partita di trent'anni fa, un dettaglio tecnico
+              su una moto o una curiosità che nessuno ti ha mai spiegato bene.
+            </p>
+            <p>
+              Scrivo, animo, monto e curo la grafica dei miei contenuti. Per questo ogni video
+              richiede tempo: preferisco pubblicare una cosa fatta bene che tre fatte di fretta.
+            </p>
+          </div>
+
+          <ol class="principles">
+            <li class="principle reveal">
+              <span class="principle-num">01</span>
+              <h3>Ritmo</h3>
+              <p>Ogni secondo deve servire. Taglio tutto quello che rallenta senza aggiungere niente.</p>
+            </li>
+            <li class="principle reveal">
+              <span class="principle-num">02</span>
+              <h3>Cura visiva</h3>
+              <p>Animazioni, grafiche e montaggio fatti a mano. L'occhio vuole la sua parte, e se la merita.</p>
+            </li>
+            <li class="principle reveal">
+              <span class="principle-num">03</span>
+              <h3>Curiosità</h3>
+              <p>Parto da una domanda che mi faccio davvero. Se interessa a me, di solito interessa anche a chi guarda.</p>
+            </li>
+            <li class="principle reveal">
+              <span class="principle-num">04</span>
+              <h3>Analisi</h3>
+              <p>Fonti, numeri e contesto. Le opinioni ci sono, ma vengono dopo i fatti.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORMAT ============ -->
+    <section class="section formats" id="format">
+      <div class="container">
+        <header class="section-head">
+          <p class="mono-label">05 — Format</p>
+          <h2 class="section-title reveal">Tre filoni,<br /><em>un solo modo di farli.</em></h2>
+        </header>
+
+        <div class="format-list">
+          <article class="format-card reveal" id="format-animate">
+            <div class="format-visual format-visual--anim" aria-hidden="true">
+              <span class="shape shape-circle"></span>
+              <span class="shape shape-square"></span>
+              <span class="shape shape-line"></span>
+              <span class="format-num">01</span>
+            </div>
+            <div class="format-body">
+              <p class="mono-label">Animazione 2D</p>
+              <h3>Storie e curiosità animate</h3>
+              <p>
+                Eventi storici, misteri, fatti strani e domande che sembrano semplici
+                ma non lo sono. Tutto raccontato con animazioni 2D, voce e un montaggio
+                che non ti lascia il tempo di annoiarti.
+              </p>
+              <ul class="tags"><li>Storia</li><li>Curiosità</li><li>Calcio animato</li><li>Fatti assurdi</li></ul>
+              <!-- SEGNAPOSTO (facoltativo): sostituisci con il link a una playlist dedicata -->
+              <a class="link-arrow" href="https://www.youtube.com/@davidekrm/shorts" target="_blank" rel="noopener">Guarda gli Short <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="format-card reveal" id="format-calcio">
+            <div class="format-visual format-visual--calcio" aria-hidden="true">
+              <span class="pitch-line pitch-mid"></span>
+              <span class="pitch-circle"></span>
+              <span class="pitch-box pitch-box-l"></span>
+              <span class="pitch-box pitch-box-r"></span>
+              <span class="format-num">02</span>
+            </div>
+            <div class="format-body">
+              <p class="mono-label">Calcio</p>
+              <h3>Storie, analisi e contenuti dedicati</h3>
+              <p>
+                Le partite che hanno cambiato qualcosa, i giocatori dimenticati troppo presto,
+                il sistema che c'è dietro al pallone. Il calcio per chi lo segue
+                e vuole andare un po' più a fondo.
+              </p>
+              <ul class="tags"><li>Storie</li><li>Tattica</li><li>Soldi e sistema</li><li>Personaggi</li></ul>
+              <!-- SEGNAPOSTO (facoltativo): sostituisci con il link a una playlist dedicata -->
+              <a class="link-arrow" href="https://www.youtube.com/@davidekrm/videos" target="_blank" rel="noopener">Guarda i video <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="format-card reveal" id="format-vlog">
+            <div class="format-visual format-visual--vlog" aria-hidden="true">
+              <span class="gauge"></span>
+              <span class="gauge-needle"></span>
+              <span class="rec"><i></i> REC</span>
+              <span class="format-num">03</span>
+            </div>
+            <div class="format-body">
+              <p class="mono-label">Vlog &amp; motori</p>
+              <h3>Vlog, motori e dietro le quinte</h3>
+              <p>
+                La parte meno costruita: moto, uscite in pista e in montagna, giornate normali
+                e come nasce un video dalla prima idea alla pubblicazione. Stesso occhio per i
+                dettagli, tono più libero.
+              </p>
+              <ul class="tags"><li>Motori</li><li>Serie CR</li><li>Behind the scenes</li><li>Quotidiano</li></ul>
+              <!-- SEGNAPOSTO (facoltativo): sostituisci con il link a una playlist dedicata -->
+              <a class="link-arrow" href="https://www.youtube.com/@davidekrm/videos" target="_blank" rel="noopener">Guarda i vlog <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CANALI E CONTATTI ============ -->
+    <section class="section channels" id="canali">
+      <div class="container">
+        <header class="section-head">
+          <p class="mono-label">06 — Canali</p>
+          <h2 class="section-title reveal">Dove trovarmi<i class="title-dash" aria-hidden="true"></i></h2>
+        </header>
+
+        <ul class="channel-list">
+          <li class="reveal">
+            <a class="channel" href="https://www.youtube.com/@davidekrm" target="_blank" rel="noopener">
+              <span class="channel-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-yt" /></svg></span>
+              <span class="channel-name">YouTube</span>
+              <span class="channel-handle">@davidekrm</span>
+              <span class="channel-desc">Video lunghi, storie animate e analisi</span>
+              <span class="channel-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a class="channel" href="https://www.tiktok.com/@davidekrm" target="_blank" rel="noopener">
+              <span class="channel-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tt" /></svg></span>
+              <span class="channel-name">TikTok</span>
+              <span class="channel-handle">@davidekrm</span>
+              <span class="channel-desc">Clip veloci, curiosità e calcio in pillole</span>
+              <span class="channel-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a class="channel" href="https://www.instagram.com/davidekrm_/" target="_blank" rel="noopener">
+              <span class="channel-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig" /></svg></span>
+              <span class="channel-name">Instagram</span>
+              <span class="channel-handle">@davidekrm_</span>
+              <span class="channel-desc">Anteprime, foto e storie quotidiane</span>
+              <span class="channel-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="contact" id="contatti">
+          <div class="contact-intro reveal">
+            <p class="mono-label">Contatti &amp; collaborazioni</p>
+            <h2 class="contact-title">Hai un progetto<br /><em>in mente?</em></h2>
+            <p>
+              Collaborazioni con brand, altri creator, eventi o un lavoro su commissione:
+              scrivimi due righe su cosa hai in mente. Rispondo a tutti.
+            </p>
+          </div>
+
+          <div class="contact-panel reveal">
+            <a class="contact-mail" href="mailto:davidekrmcollab@gmail.com?subject=Collaborazione%20con%20davidekrm">
+              <span class="mono-label">Email</span>
+              <span class="contact-mail-address">davidekrmcollab@gmail.com</span>
+              <span class="channel-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <div class="contact-cols">
+              <div>
+                <p class="mono-label">Di cosa possiamo parlare</p>
+                <ul class="plain-list">
+                  <li>Integrazioni e video sponsorizzati</li>
+                  <li>Collaborazioni con altri creator</li>
+                  <li>Eventi, moto e motori</li>
+                  <li>Animazioni, montaggio e grafiche</li>
+                </ul>
+              </div>
+              <div>
+                <p class="mono-label">Cosa scrivermi</p>
+                <ul class="plain-list">
+                  <li>Chi sei e cosa fai</li>
+                  <li>L'idea, anche solo abbozzata</li>
+                  <li>Tempi e budget indicativi</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <button class="btn btn-ghost btn-small" type="button" data-copy-email="davidekrmcollab@gmail.com">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy" /></svg>
+                <span data-copy-label>Copia indirizzo</span>
+              </button>
+              <a class="link-arrow" href="mailto:davidekrmcollab@gmail.com?subject=Richiesta%20media%20kit%20%E2%80%94%20davidekrm">Richiedi il media kit <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#top" class="footer-brand" aria-label="davidekrm, torna all'inizio">
+        <img src="assets/logo-davidekrm.png" alt="" width="112" height="112" loading="lazy" />
+        <span class="logo-word logo-word--big" aria-hidden="true">DAVIDE<i class="logo-dash"></i>KRM</span>
+      </a>
+      <nav class="footer-links" aria-label="Social e contatti">
+        <a href="https://www.youtube.com/@davidekrm" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.tiktok.com/@davidekrm" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.instagram.com/davidekrm_/" target="_blank" rel="noopener">Instagram</a>
+        <a href="#servizi">Servizi</a>
+        <a href="mailto:davidekrmcollab@gmail.com">Email</a>
+      </nav>
+      <p class="footer-meta">
+        <span>© <span id="year">2026</span> davidekrm · Fatto con cura, come i video.</span>
+        <a href="#top" class="back-top">Torna su ↑</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Icone (riusate con <use href="#...">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-yt" viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9L15.5 12l-5.8 3.1Z"/></symbol>
+    <symbol id="i-tt" viewBox="0 0 24 24"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.2a6.3 6.3 0 1 0 5.3 6.2V8.6a7.7 7.7 0 0 0 4.5 1.4V6.7a4.5 4.5 0 0 1-4.5-4.7Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM12 2.2c-2.7 0-3 0-4 .1-3.6.2-5.6 2.1-5.7 5.7-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.6 2.1 5.6 5.7 5.7 1 .1 1.3.1 4 .1s3 0 4-.1c3.6-.2 5.6-2.1 5.7-5.7.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.6-2.1-5.6-5.7-5.7-1-.1-1.3-.1-4-.1Zm0 1.8c2.6 0 2.9 0 4 .1 2.6.1 3.8 1.4 3.9 3.9.1 1 .1 1.3.1 4s0 2.9-.1 4c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-4 .1s-2.9 0-4-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-4s0-2.9.1-4C4.2 5.4 5.4 4.2 8 4.1c1-.1 1.3-.1 4-.1Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 9h10v12H9zM5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  </svg>
+
+  <!-- Dati (modificabili / generati dagli script). Vanno caricati prima di script.js. -->
+  <script src="data/stats.js" defer></script>
+  <script src="data/videos.js" defer></script>
+  <script src="data/featured.js" defer></script>
+  <script src="data/services.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
