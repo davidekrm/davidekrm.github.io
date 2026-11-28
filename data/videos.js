@@ -2,13 +2,13 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-11-28T20:37:21.229Z",
+  "updatedAt": "2026-11-28T20:40:38.669Z",
   "videos": [
     {
       "id": "zYXTg08r1vs",
       "title": "Il Sistema Nascosto Che Muove il Calcio (e Ti Fa Pagare)",
       "published": "2026-11-27T16:32:07+00:00",
-      "views": 81,
+      "views": 92,
       "url": "https://www.youtube.com/watch?v=zYXTg08r1vs"
     },
     {
@@ -94,28 +94,28 @@ window.DKRM_VIDEOS = {
       "id": "vlUWnskrRO4",
       "title": "Milan avanti 3-0… e rimontato in 6 MINUTI: Istanbul 2005 😱 #shorts",
       "published": "2026-11-28T19:30:34+00:00",
-      "views": 3222,
+      "views": 3316,
       "url": "https://www.youtube.com/shorts/vlUWnskrRO4"
     },
     {
       "id": "yAwqoLzq5J0",
       "title": "I cartellini gialli e rossi? Nati a un SEMAFORO 🟨🟥 #shorts",
       "published": "2026-11-28T16:45:24+00:00",
-      "views": 3956,
+      "views": 3970,
       "url": "https://www.youtube.com/shorts/yAwqoLzq5J0"
     },
     {
       "id": "DMLOy4Pb9Zc",
       "title": "Rubarono la Coppa del Mondo… e la ritrovò un CANE 🐶🏆 #shorts #coppadelmondo  #pickles  #football",
       "published": "2026-11-28T13:30:17+00:00",
-      "views": 5155,
+      "views": 5212,
       "url": "https://www.youtube.com/shorts/DMLOy4Pb9Zc"
     },
     {
       "id": "903Kv8Vjtzg",
       "title": "Nemici in guerra… ma a Natale giocarono a calcio ⚽🎄 #shorts #natale #1914 #animazione",
       "published": "2026-11-28T10:30:10+00:00",
-      "views": 2783,
+      "views": 2790,
       "url": "https://www.youtube.com/shorts/903Kv8Vjtzg"
     },
     {
@@ -143,21 +143,21 @@ window.DKRM_VIDEOS = {
       "id": "WDxvROLhZmo",
       "title": "\"Il Piombo\" fa Hat-Trick 🦾⚫🔵  #pioesposito  #atalantainter  #seriea #inter #calcioedit #viralshorts",
       "published": "2026-11-24T12:30:25+00:00",
-      "views": 45439,
+      "views": 45606,
       "url": "https://www.youtube.com/shorts/WDxvROLhZmo"
     },
     {
       "id": "XAfGFi9dx8Y",
       "title": "Ha segnato Ghostalo Ramos 👻🇵🇹  #football #ramos #ilpancio #acmilan #edit #perte #viralshorts #seriea",
       "published": "2026-11-23T16:21:08+00:00",
-      "views": 74039,
+      "views": 74069,
       "url": "https://www.youtube.com/shorts/XAfGFi9dx8Y"
     },
     {
       "id": "T3Xd68qfm3E",
       "title": "Bobby Malen cala il poker ♠️♥️♣️♦️#malen #ilpancio #perte #trend #viralshorts #asroma #poker #viral",
       "published": "2026-11-22T18:29:55+00:00",
-      "views": 39762,
+      "views": 39774,
       "url": "https://www.youtube.com/shorts/T3Xd68qfm3E"
     },
     {
