@@ -2,20 +2,20 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-11-28T20:40:38.669Z",
+  "updatedAt": "2026-11-29T01:17:16.849Z",
   "videos": [
     {
       "id": "zYXTg08r1vs",
       "title": "Il Sistema Nascosto Che Muove il Calcio (e Ti Fa Pagare)",
       "published": "2026-11-27T16:32:07+00:00",
-      "views": 92,
+      "views": 95,
       "url": "https://www.youtube.com/watch?v=zYXTg08r1vs"
     },
     {
       "id": "iafYI9wrhdk",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10",
       "published": "2026-11-26T13:05:20+00:00",
-      "views": 183,
+      "views": 208,
       "url": "https://www.youtube.com/watch?v=iafYI9wrhdk"
     },
     {
@@ -94,77 +94,77 @@ window.DKRM_VIDEOS = {
       "id": "vlUWnskrRO4",
       "title": "Milan avanti 3-0… e rimontato in 6 MINUTI: Istanbul 2005 😱 #shorts",
       "published": "2026-11-28T19:30:34+00:00",
-      "views": 3316,
+      "views": 7779,
       "url": "https://www.youtube.com/shorts/vlUWnskrRO4"
     },
     {
       "id": "yAwqoLzq5J0",
       "title": "I cartellini gialli e rossi? Nati a un SEMAFORO 🟨🟥 #shorts",
       "published": "2026-11-28T16:45:24+00:00",
-      "views": 3970,
+      "views": 10767,
       "url": "https://www.youtube.com/shorts/yAwqoLzq5J0"
     },
     {
       "id": "DMLOy4Pb9Zc",
       "title": "Rubarono la Coppa del Mondo… e la ritrovò un CANE 🐶🏆 #shorts #coppadelmondo  #pickles  #football",
       "published": "2026-11-28T13:30:17+00:00",
-      "views": 5212,
+      "views": 7836,
       "url": "https://www.youtube.com/shorts/DMLOy4Pb9Zc"
     },
     {
       "id": "903Kv8Vjtzg",
       "title": "Nemici in guerra… ma a Natale giocarono a calcio ⚽🎄 #shorts #natale #1914 #animazione",
       "published": "2026-11-28T10:30:10+00:00",
-      "views": 2790,
+      "views": 3343,
       "url": "https://www.youtube.com/shorts/903Kv8Vjtzg"
     },
     {
       "id": "_LDLRRbyt58",
       "title": "Come ti frega il calcio moderno (video completo su @davidekrm) #storie #viral #animazioni #curiosità",
       "published": "2026-11-27T19:16:34+00:00",
-      "views": 1111,
+      "views": 1146,
       "url": "https://www.youtube.com/shorts/_LDLRRbyt58"
     },
     {
       "id": "57ILL95rhtY",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10? 🔟⚽ #shorts #calcio  #football #maradona #trend",
       "published": "2026-11-26T13:26:44+00:00",
-      "views": 1324,
+      "views": 1359,
       "url": "https://www.youtube.com/shorts/57ILL95rhtY"
     },
     {
       "id": "AYUr4BdWMrU",
       "title": "Gustavo Varela insegna calcio al tuo attaccante preferito 🇵🇹💫 #varela #monza #seriea #stressata #fyp",
       "published": "2026-11-25T16:17:01+00:00",
-      "views": 105721,
+      "views": 108547,
       "url": "https://www.youtube.com/shorts/AYUr4BdWMrU"
     },
     {
       "id": "WDxvROLhZmo",
       "title": "\"Il Piombo\" fa Hat-Trick 🦾⚫🔵  #pioesposito  #atalantainter  #seriea #inter #calcioedit #viralshorts",
       "published": "2026-11-24T12:30:25+00:00",
-      "views": 45606,
+      "views": 49599,
       "url": "https://www.youtube.com/shorts/WDxvROLhZmo"
     },
     {
       "id": "XAfGFi9dx8Y",
       "title": "Ha segnato Ghostalo Ramos 👻🇵🇹  #football #ramos #ilpancio #acmilan #edit #perte #viralshorts #seriea",
       "published": "2026-11-23T16:21:08+00:00",
-      "views": 74069,
+      "views": 75612,
       "url": "https://www.youtube.com/shorts/XAfGFi9dx8Y"
     },
     {
       "id": "T3Xd68qfm3E",
       "title": "Bobby Malen cala il poker ♠️♥️♣️♦️#malen #ilpancio #perte #trend #viralshorts #asroma #poker #viral",
       "published": "2026-11-22T18:29:55+00:00",
-      "views": 39774,
+      "views": 40562,
       "url": "https://www.youtube.com/shorts/T3Xd68qfm3E"
     },
     {
       "id": "HJ_BU1vuAhM",
       "title": "Da chi faceva paura a tutta Europa a questo, cosa ci hanno fatto...🤍🖤 Torneremo mai a quei livelli?",
       "published": "2026-11-20T20:04:03+00:00",
-      "views": 8474,
+      "views": 8555,
       "url": "https://www.youtube.com/shorts/HJ_BU1vuAhM"
     },
     {
