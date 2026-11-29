@@ -2,20 +2,20 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-11-29T13:06:03.091Z",
+  "updatedAt": "2026-11-29T18:58:57.673Z",
   "videos": [
     {
       "id": "zYXTg08r1vs",
       "title": "Il Sistema Nascosto Che Muove il Calcio (e Ti Fa Pagare)",
       "published": "2026-11-27T16:32:07+00:00",
-      "views": 101,
+      "views": 107,
       "url": "https://www.youtube.com/watch?v=zYXTg08r1vs"
     },
     {
       "id": "iafYI9wrhdk",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10",
       "published": "2026-11-26T13:05:20+00:00",
-      "views": 231,
+      "views": 279,
       "url": "https://www.youtube.com/watch?v=iafYI9wrhdk"
     },
     {
@@ -71,7 +71,7 @@ window.DKRM_VIDEOS = {
       "id": "oL12zq1pPAQ",
       "title": "CR #3 - Cosa significa guidare SENZA frizione!",
       "published": "2025-03-15T06:15:04+00:00",
-      "views": 693,
+      "views": 694,
       "url": "https://www.youtube.com/watch?v=oL12zq1pPAQ"
     },
     {
@@ -91,88 +91,88 @@ window.DKRM_VIDEOS = {
   ],
   "shorts": [
     {
+      "id": "rlVesVHQcrU",
+      "title": "Barcellona-PSG 6-1: l'esultanza fu registrata dai SISMOGRAFI 🌋⚽ #shorts",
+      "published": "2026-11-29T16:30:16+00:00",
+      "views": 2444,
+      "url": "https://www.youtube.com/shorts/rlVesVHQcrU"
+    },
+    {
+      "id": "3lxmQpgKX6I",
+      "title": "Un POLPO ha indovinato 8 partite su 8 ai Mondiali 🐙⚽ #shorts",
+      "published": "2026-11-29T13:30:31+00:00",
+      "views": 3378,
+      "url": "https://www.youtube.com/shorts/3lxmQpgKX6I"
+    },
+    {
       "id": "VP8Kf1t5Xtk",
       "title": "Il contratto di MESSI fu firmato su un tovagliolo 🧻⚽ #shorts",
       "published": "2026-11-29T10:30:16+00:00",
-      "views": 759,
+      "views": 1365,
       "url": "https://www.youtube.com/shorts/VP8Kf1t5Xtk"
     },
     {
       "id": "0VzAAfVPv1M",
       "title": "Lo sapevi che la JUVENTUS doveva essere ROSA? 🩷⚫⚪ #shorts",
       "published": "2026-11-29T07:30:05+00:00",
-      "views": 3820,
+      "views": 8077,
       "url": "https://www.youtube.com/shorts/0VzAAfVPv1M"
     },
     {
       "id": "vlUWnskrRO4",
       "title": "Milan avanti 3-0… e rimontato in 6 MINUTI: Istanbul 2005 😱 #shorts",
       "published": "2026-11-28T19:30:34+00:00",
-      "views": 17962,
+      "views": 24249,
       "url": "https://www.youtube.com/shorts/vlUWnskrRO4"
     },
     {
       "id": "yAwqoLzq5J0",
       "title": "I cartellini gialli e rossi? Nati a un SEMAFORO 🟨🟥 #shorts",
       "published": "2026-11-28T16:45:24+00:00",
-      "views": 33720,
+      "views": 40270,
       "url": "https://www.youtube.com/shorts/yAwqoLzq5J0"
     },
     {
       "id": "DMLOy4Pb9Zc",
       "title": "Rubarono la Coppa del Mondo… e la ritrovò un CANE 🐶🏆 #shorts #coppadelmondo  #pickles  #football",
       "published": "2026-11-28T13:30:17+00:00",
-      "views": 11085,
+      "views": 12300,
       "url": "https://www.youtube.com/shorts/DMLOy4Pb9Zc"
     },
     {
       "id": "903Kv8Vjtzg",
       "title": "Nemici in guerra… ma a Natale giocarono a calcio ⚽🎄 #shorts #natale #1914 #animazione",
       "published": "2026-11-28T10:30:10+00:00",
-      "views": 3719,
+      "views": 3869,
       "url": "https://www.youtube.com/shorts/903Kv8Vjtzg"
     },
     {
       "id": "_LDLRRbyt58",
       "title": "Come ti frega il calcio moderno (video completo su @davidekrm) #storie #viral #animazioni #curiosità",
       "published": "2026-11-27T19:16:34+00:00",
-      "views": 1198,
+      "views": 1206,
       "url": "https://www.youtube.com/shorts/_LDLRRbyt58"
     },
     {
       "id": "57ILL95rhtY",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10? 🔟⚽ #shorts #calcio  #football #maradona #trend",
       "published": "2026-11-26T13:26:44+00:00",
-      "views": 1412,
+      "views": 1435,
       "url": "https://www.youtube.com/shorts/57ILL95rhtY"
     },
     {
       "id": "AYUr4BdWMrU",
       "title": "Gustavo Varela insegna calcio al tuo attaccante preferito 🇵🇹💫 #varela #monza #seriea #stressata #fyp",
       "published": "2026-11-25T16:17:01+00:00",
-      "views": 112612,
+      "views": 118033,
       "url": "https://www.youtube.com/shorts/AYUr4BdWMrU"
     },
     {
       "id": "WDxvROLhZmo",
       "title": "\"Il Piombo\" fa Hat-Trick 🦾⚫🔵  #pioesposito  #atalantainter  #seriea #inter #calcioedit #viralshorts",
       "published": "2026-11-24T12:30:25+00:00",
-      "views": 51270,
+      "views": 53682,
       "url": "https://www.youtube.com/shorts/WDxvROLhZmo"
-    },
-    {
-      "id": "XAfGFi9dx8Y",
-      "title": "Ha segnato Ghostalo Ramos 👻🇵🇹  #football #ramos #ilpancio #acmilan #edit #perte #viralshorts #seriea",
-      "published": "2026-11-23T16:21:08+00:00",
-      "views": 76728,
-      "url": "https://www.youtube.com/shorts/XAfGFi9dx8Y"
-    },
-    {
-      "id": "T3Xd68qfm3E",
-      "title": "Bobby Malen cala il poker ♠️♥️♣️♦️#malen #ilpancio #perte #trend #viralshorts #asroma #poker #viral",
-      "published": "2026-11-22T18:29:55+00:00",
-      "views": 41431,
-      "url": "https://www.youtube.com/shorts/T3Xd68qfm3E"
     }
   ]
 };
