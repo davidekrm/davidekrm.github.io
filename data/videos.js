@@ -2,13 +2,13 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-11-30T01:24:38.999Z",
+  "updatedAt": "2026-11-30T07:43:12.099Z",
   "videos": [
     {
       "id": "zYXTg08r1vs",
       "title": "Il Sistema Nascosto Che Muove il Calcio (e Ti Fa Pagare)",
       "published": "2026-11-27T16:32:07+00:00",
-      "views": 100,
+      "views": 114,
       "url": "https://www.youtube.com/watch?v=zYXTg08r1vs"
     },
     {
@@ -22,7 +22,7 @@ window.DKRM_VIDEOS = {
       "id": "Fm1SYSZiF1Q",
       "title": "CR #9 - DISASTRO IN PISTA: CI SIAMO SCHIANTATI? 😱 ( FINITO MALE)",
       "published": "2026-01-06T01:34:43+00:00",
-      "views": 991,
+      "views": 992,
       "url": "https://www.youtube.com/watch?v=Fm1SYSZiF1Q"
     },
     {
@@ -94,84 +94,84 @@ window.DKRM_VIDEOS = {
       "id": "XJ6hWwMew4s",
       "title": "Leicester campione a 5000 a 1: il miracolo di Ranieri 🦊🏆 #shorts",
       "published": "2026-11-29T19:30:38+00:00",
-      "views": 1132,
+      "views": 1248,
       "url": "https://www.youtube.com/shorts/XJ6hWwMew4s"
     },
     {
       "id": "rlVesVHQcrU",
       "title": "Barcellona-PSG 6-1: l'esultanza fu registrata dai SISMOGRAFI 🌋⚽ #shorts",
       "published": "2026-11-29T16:30:16+00:00",
-      "views": 9257,
+      "views": 10146,
       "url": "https://www.youtube.com/shorts/rlVesVHQcrU"
     },
     {
       "id": "3lxmQpgKX6I",
       "title": "Un POLPO ha indovinato 8 partite su 8 ai Mondiali 🐙⚽ #shorts",
       "published": "2026-11-29T13:30:31+00:00",
-      "views": 11699,
+      "views": 12627,
       "url": "https://www.youtube.com/shorts/3lxmQpgKX6I"
     },
     {
       "id": "VP8Kf1t5Xtk",
       "title": "Il contratto di MESSI fu firmato su un tovagliolo 🧻⚽ #shorts",
       "published": "2026-11-29T10:30:16+00:00",
-      "views": 2004,
+      "views": 2044,
       "url": "https://www.youtube.com/shorts/VP8Kf1t5Xtk"
     },
     {
       "id": "0VzAAfVPv1M",
       "title": "Lo sapevi che la JUVENTUS doveva essere ROSA? 🩷⚫⚪ #shorts",
       "published": "2026-11-29T07:30:05+00:00",
-      "views": 14818,
+      "views": 15094,
       "url": "https://www.youtube.com/shorts/0VzAAfVPv1M"
     },
     {
       "id": "vlUWnskrRO4",
       "title": "Milan avanti 3-0… e rimontato in 6 MINUTI: Istanbul 2005 😱 #shorts",
       "published": "2026-11-28T19:30:34+00:00",
-      "views": 30455,
+      "views": 30481,
       "url": "https://www.youtube.com/shorts/vlUWnskrRO4"
     },
     {
       "id": "yAwqoLzq5J0",
       "title": "I cartellini gialli e rossi? Nati a un SEMAFORO 🟨🟥 #shorts",
       "published": "2026-11-28T16:45:24+00:00",
-      "views": 43770,
+      "views": 43968,
       "url": "https://www.youtube.com/shorts/yAwqoLzq5J0"
     },
     {
       "id": "DMLOy4Pb9Zc",
       "title": "Rubarono la Coppa del Mondo… e la ritrovò un CANE 🐶🏆 #shorts #coppadelmondo  #pickles  #football",
       "published": "2026-11-28T13:30:17+00:00",
-      "views": 14166,
+      "views": 14201,
       "url": "https://www.youtube.com/shorts/DMLOy4Pb9Zc"
     },
     {
       "id": "903Kv8Vjtzg",
       "title": "Nemici in guerra… ma a Natale giocarono a calcio ⚽🎄 #shorts #natale #1914 #animazione",
       "published": "2026-11-28T10:30:10+00:00",
-      "views": 4096,
+      "views": 4148,
       "url": "https://www.youtube.com/shorts/903Kv8Vjtzg"
     },
     {
       "id": "_LDLRRbyt58",
       "title": "Come ti frega il calcio moderno (video completo su @davidekrm) #storie #viral #animazioni #curiosità",
       "published": "2026-11-27T19:16:34+00:00",
-      "views": 1251,
+      "views": 1252,
       "url": "https://www.youtube.com/shorts/_LDLRRbyt58"
     },
     {
       "id": "57ILL95rhtY",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10? 🔟⚽ #shorts #calcio  #football #maradona #trend",
       "published": "2026-11-26T13:26:44+00:00",
-      "views": 1464,
+      "views": 1465,
       "url": "https://www.youtube.com/shorts/57ILL95rhtY"
     },
     {
       "id": "AYUr4BdWMrU",
       "title": "Gustavo Varela insegna calcio al tuo attaccante preferito 🇵🇹💫 #varela #monza #seriea #stressata #fyp",
       "published": "2026-11-25T16:17:01+00:00",
-      "views": 122689,
+      "views": 122906,
       "url": "https://www.youtube.com/shorts/AYUr4BdWMrU"
     }
   ]
