@@ -2,13 +2,13 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-02T08:32:16.518Z",
+  "updatedAt": "2026-12-02T14:18:09.108Z",
   "videos": [
     {
       "id": "41VjqUl4kBE",
-      "title": "La Juventus è Morta",
+      "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 337,
+      "views": 433,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -22,7 +22,7 @@ window.DKRM_VIDEOS = {
       "id": "iafYI9wrhdk",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10",
       "published": "2026-11-26T13:05:20+00:00",
-      "views": 429,
+      "views": 431,
       "url": "https://www.youtube.com/watch?v=iafYI9wrhdk"
     },
     {
@@ -91,88 +91,88 @@ window.DKRM_VIDEOS = {
   ],
   "shorts": [
     {
+      "id": "IP_c2UtH1Jo",
+      "title": "Arrivò PRIMO alla maratona olimpica… ma lo squalificarono 🏃‍♂️🏆 #shorts",
+      "published": "2026-12-02T13:30:11+00:00",
+      "views": 458,
+      "url": "https://www.youtube.com/shorts/IP_c2UtH1Jo"
+    },
+    {
+      "id": "QawK3egkxI4",
+      "title": "Il Grande Torino e il giocatore che non salì su quell'aereo 🕊️ #shorts",
+      "published": "2026-12-02T10:30:24+00:00",
+      "views": 829,
+      "url": "https://www.youtube.com/shorts/QawK3egkxI4"
+    },
+    {
       "id": "nnTqmW10eKc",
       "title": "L'ULTIMA partita di Zidane finì con una TESTATA 😱🏆 #shorts",
       "published": "2026-12-01T16:30:38+00:00",
-      "views": 24674,
+      "views": 28951,
       "url": "https://www.youtube.com/shorts/nnTqmW10eKc"
     },
     {
       "id": "r-uywRiWKzI",
       "title": "Il CALCIO VOLANTE di Cantona… e la vendetta perfetta 🦅⚽ #shorts",
       "published": "2026-12-01T13:30:38+00:00",
-      "views": 6811,
+      "views": 7167,
       "url": "https://www.youtube.com/shorts/r-uywRiWKzI"
     },
     {
       "id": "BJtq-fn_pQE",
       "title": "Cavallo Pazzo in Serie A 🐎⚽ #calcio #meme #acmilan #cavallopazzo #rabiot #goviral #football  #seriea",
       "published": "2026-12-01T09:00:07+00:00",
-      "views": 2889,
+      "views": 3089,
       "url": "https://www.youtube.com/shorts/BJtq-fn_pQE"
     },
     {
       "id": "CPWcc_JMQmM",
       "title": "Il rigore più FOLLE della storia: così nacque il CUCCHIAIO 🥄⚽ #shorts",
       "published": "2026-11-30T19:30:19+00:00",
-      "views": 4887,
+      "views": 5057,
       "url": "https://www.youtube.com/shorts/CPWcc_JMQmM"
     },
     {
       "id": "oxEq8UC7y6M",
       "title": "Il TRADITORE: al Camp Nou gli lanciarono una testa di maiale 🐷⚽ #shorts",
       "published": "2026-11-30T16:30:22+00:00",
-      "views": 5031,
+      "views": 5268,
       "url": "https://www.youtube.com/shorts/oxEq8UC7y6M"
     },
     {
       "id": "fOisV46nU-s",
       "title": "Partita sospesa… ma il portiere restò in porta 15 minuti 🌫️🧤 #shorts",
       "published": "2026-11-30T13:30:39+00:00",
-      "views": 8229,
+      "views": 8504,
       "url": "https://www.youtube.com/shorts/fOisV46nU-s"
     },
     {
       "id": "53IdsKsi6qk",
       "title": "149-0: la partita più assurda della storia, TUTTA di autogol 🤯 #shorts",
       "published": "2026-11-30T10:30:29+00:00",
-      "views": 29534,
+      "views": 29582,
       "url": "https://www.youtube.com/shorts/53IdsKsi6qk"
     },
     {
       "id": "XJ6hWwMew4s",
       "title": "Leicester campione a 5000 a 1: il miracolo di Ranieri 🦊🏆 #shorts",
       "published": "2026-11-29T19:30:38+00:00",
-      "views": 6354,
+      "views": 6509,
       "url": "https://www.youtube.com/shorts/XJ6hWwMew4s"
     },
     {
       "id": "rlVesVHQcrU",
       "title": "Barcellona-PSG 6-1: l'esultanza fu registrata dai SISMOGRAFI 🌋⚽ #shorts",
       "published": "2026-11-29T16:30:16+00:00",
-      "views": 107741,
+      "views": 109713,
       "url": "https://www.youtube.com/shorts/rlVesVHQcrU"
     },
     {
       "id": "3lxmQpgKX6I",
       "title": "Un POLPO ha indovinato 8 partite su 8 ai Mondiali 🐙⚽ #shorts",
       "published": "2026-11-29T13:30:31+00:00",
-      "views": 41993,
+      "views": 42143,
       "url": "https://www.youtube.com/shorts/3lxmQpgKX6I"
-    },
-    {
-      "id": "VP8Kf1t5Xtk",
-      "title": "Il contratto di MESSI fu firmato su un tovagliolo 🧻⚽ #shorts",
-      "published": "2026-11-29T10:30:16+00:00",
-      "views": 4538,
-      "url": "https://www.youtube.com/shorts/VP8Kf1t5Xtk"
-    },
-    {
-      "id": "0VzAAfVPv1M",
-      "title": "Lo sapevi che la JUVENTUS doveva essere ROSA? 🩷⚫⚪ #shorts",
-      "published": "2026-11-29T07:30:05+00:00",
-      "views": 20079,
-      "url": "https://www.youtube.com/shorts/0VzAAfVPv1M"
     }
   ]
 };
