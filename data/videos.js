@@ -2,27 +2,27 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-01T20:05:42.084Z",
+  "updatedAt": "2026-12-02T02:15:03.505Z",
   "videos": [
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 204,
+      "views": 275,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
       "id": "zYXTg08r1vs",
       "title": "Il Sistema Nascosto Che Muove il Calcio (e Ti Fa Pagare)",
       "published": "2026-11-27T16:32:07+00:00",
-      "views": 147,
+      "views": 144,
       "url": "https://www.youtube.com/watch?v=zYXTg08r1vs"
     },
     {
       "id": "iafYI9wrhdk",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10",
       "published": "2026-11-26T13:05:20+00:00",
-      "views": 394,
+      "views": 424,
       "url": "https://www.youtube.com/watch?v=iafYI9wrhdk"
     },
     {
@@ -36,7 +36,7 @@ window.DKRM_VIDEOS = {
       "id": "kQcyTKXSxVc",
       "title": "CR #8 - PASSO SAN LEONARDO FULL GAS 🔥🔥│ Beta TOP 85 + Husqvarna sm 125",
       "published": "2025-03-26T15:18:34+00:00",
-      "views": 1060,
+      "views": 1061,
       "url": "https://www.youtube.com/watch?v=kQcyTKXSxVc"
     },
     {
@@ -50,7 +50,7 @@ window.DKRM_VIDEOS = {
       "id": "9-SYTcv0azk",
       "title": "CR #7 - PT.1 Come NON FARE la SUBEQUANA! (SS 261) *DISASTRO* 💥💥",
       "published": "2025-03-23T00:02:22+00:00",
-      "views": 460,
+      "views": 461,
       "url": "https://www.youtube.com/watch?v=9-SYTcv0azk"
     },
     {
@@ -78,7 +78,7 @@ window.DKRM_VIDEOS = {
       "id": "oL12zq1pPAQ",
       "title": "CR #3 - Cosa significa guidare SENZA frizione!",
       "published": "2025-03-15T06:15:04+00:00",
-      "views": 695,
+      "views": 694,
       "url": "https://www.youtube.com/watch?v=oL12zq1pPAQ"
     },
     {
@@ -94,84 +94,84 @@ window.DKRM_VIDEOS = {
       "id": "nnTqmW10eKc",
       "title": "L'ULTIMA partita di Zidane finì con una TESTATA 😱🏆 #shorts",
       "published": "2026-12-01T16:30:38+00:00",
-      "views": 7714,
+      "views": 20484,
       "url": "https://www.youtube.com/shorts/nnTqmW10eKc"
     },
     {
       "id": "r-uywRiWKzI",
       "title": "Il CALCIO VOLANTE di Cantona… e la vendetta perfetta 🦅⚽ #shorts",
       "published": "2026-12-01T13:30:38+00:00",
-      "views": 4239,
+      "views": 6386,
       "url": "https://www.youtube.com/shorts/r-uywRiWKzI"
     },
     {
       "id": "BJtq-fn_pQE",
       "title": "Cavallo Pazzo in Serie A 🐎⚽ #calcio #meme #acmilan #cavallopazzo #rabiot #goviral #football  #seriea",
       "published": "2026-12-01T09:00:07+00:00",
-      "views": 1385,
+      "views": 2632,
       "url": "https://www.youtube.com/shorts/BJtq-fn_pQE"
     },
     {
       "id": "CPWcc_JMQmM",
       "title": "Il rigore più FOLLE della storia: così nacque il CUCCHIAIO 🥄⚽ #shorts",
       "published": "2026-11-30T19:30:19+00:00",
-      "views": 4304,
+      "views": 4843,
       "url": "https://www.youtube.com/shorts/CPWcc_JMQmM"
     },
     {
       "id": "oxEq8UC7y6M",
       "title": "Il TRADITORE: al Camp Nou gli lanciarono una testa di maiale 🐷⚽ #shorts",
       "published": "2026-11-30T16:30:22+00:00",
-      "views": 3947,
+      "views": 4686,
       "url": "https://www.youtube.com/shorts/oxEq8UC7y6M"
     },
     {
       "id": "fOisV46nU-s",
       "title": "Partita sospesa… ma il portiere restò in porta 15 minuti 🌫️🧤 #shorts",
       "published": "2026-11-30T13:30:39+00:00",
-      "views": 7359,
+      "views": 8109,
       "url": "https://www.youtube.com/shorts/fOisV46nU-s"
     },
     {
       "id": "53IdsKsi6qk",
       "title": "149-0: la partita più assurda della storia, TUTTA di autogol 🤯 #shorts",
       "published": "2026-11-30T10:30:29+00:00",
-      "views": 28918,
+      "views": 29509,
       "url": "https://www.youtube.com/shorts/53IdsKsi6qk"
     },
     {
       "id": "XJ6hWwMew4s",
       "title": "Leicester campione a 5000 a 1: il miracolo di Ranieri 🦊🏆 #shorts",
       "published": "2026-11-29T19:30:38+00:00",
-      "views": 5909,
+      "views": 6237,
       "url": "https://www.youtube.com/shorts/XJ6hWwMew4s"
     },
     {
       "id": "rlVesVHQcrU",
       "title": "Barcellona-PSG 6-1: l'esultanza fu registrata dai SISMOGRAFI 🌋⚽ #shorts",
       "published": "2026-11-29T16:30:16+00:00",
-      "views": 98314,
+      "views": 105231,
       "url": "https://www.youtube.com/shorts/rlVesVHQcrU"
     },
     {
       "id": "3lxmQpgKX6I",
       "title": "Un POLPO ha indovinato 8 partite su 8 ai Mondiali 🐙⚽ #shorts",
       "published": "2026-11-29T13:30:31+00:00",
-      "views": 41627,
+      "views": 41977,
       "url": "https://www.youtube.com/shorts/3lxmQpgKX6I"
     },
     {
       "id": "VP8Kf1t5Xtk",
       "title": "Il contratto di MESSI fu firmato su un tovagliolo 🧻⚽ #shorts",
       "published": "2026-11-29T10:30:16+00:00",
-      "views": 4214,
+      "views": 4525,
       "url": "https://www.youtube.com/shorts/VP8Kf1t5Xtk"
     },
     {
       "id": "0VzAAfVPv1M",
       "title": "Lo sapevi che la JUVENTUS doveva essere ROSA? 🩷⚫⚪ #shorts",
       "published": "2026-11-29T07:30:05+00:00",
-      "views": 19564,
+      "views": 20031,
       "url": "https://www.youtube.com/shorts/0VzAAfVPv1M"
     }
   ]
