@@ -2,20 +2,20 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-03T02:28:40.819Z",
+  "updatedAt": "2026-12-03T08:38:01.251Z",
   "videos": [
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 3431,
+      "views": 3509,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
       "id": "zYXTg08r1vs",
       "title": "Il Sistema Nascosto Che Muove il Calcio (e Ti Fa Pagare)",
       "published": "2026-11-27T16:32:07+00:00",
-      "views": 147,
+      "views": 148,
       "url": "https://www.youtube.com/watch?v=zYXTg08r1vs"
     },
     {
@@ -71,7 +71,7 @@ window.DKRM_VIDEOS = {
       "id": "CQ0vVeFuv7Y",
       "title": "CR #4 - Cosa significa ANDARE a SCUOLA in ALASKA! + *miscela 1%!*",
       "published": "2025-03-16T22:21:14+00:00",
-      "views": 1402,
+      "views": 1403,
       "url": "https://www.youtube.com/watch?v=CQ0vVeFuv7Y"
     },
     {
@@ -94,7 +94,7 @@ window.DKRM_VIDEOS = {
       "id": "ZPcokqrIQ70",
       "title": "La MANO DI DIO e il GOL DEL SECOLO… nella stessa partita 🤯⚽ #shorts",
       "published": "2026-12-02T19:30:10+00:00",
-      "views": 11380,
+      "views": 11484,
       "url": "https://www.youtube.com/shorts/ZPcokqrIQ70"
     },
     {
@@ -108,63 +108,63 @@ window.DKRM_VIDEOS = {
       "id": "IP_c2UtH1Jo",
       "title": "Arrivò PRIMO alla maratona olimpica… ma lo squalificarono 🏃‍♂️🏆 #shorts",
       "published": "2026-12-02T13:30:11+00:00",
-      "views": 1825,
+      "views": 1827,
       "url": "https://www.youtube.com/shorts/IP_c2UtH1Jo"
     },
     {
       "id": "QawK3egkxI4",
       "title": "Il Grande Torino e il giocatore che non salì su quell'aereo 🕊️ #shorts",
       "published": "2026-12-02T10:30:24+00:00",
-      "views": 3390,
+      "views": 3440,
       "url": "https://www.youtube.com/shorts/QawK3egkxI4"
     },
     {
       "id": "nnTqmW10eKc",
       "title": "L'ULTIMA partita di Zidane finì con una TESTATA 😱🏆 #shorts",
       "published": "2026-12-01T16:30:38+00:00",
-      "views": 38707,
+      "views": 38738,
       "url": "https://www.youtube.com/shorts/nnTqmW10eKc"
     },
     {
       "id": "r-uywRiWKzI",
       "title": "Il CALCIO VOLANTE di Cantona… e la vendetta perfetta 🦅⚽ #shorts",
       "published": "2026-12-01T13:30:38+00:00",
-      "views": 8329,
+      "views": 8334,
       "url": "https://www.youtube.com/shorts/r-uywRiWKzI"
     },
     {
       "id": "BJtq-fn_pQE",
       "title": "Cavallo Pazzo in Serie A 🐎⚽ #calcio #meme #acmilan #cavallopazzo #rabiot #goviral #football  #seriea",
       "published": "2026-12-01T09:00:07+00:00",
-      "views": 4545,
+      "views": 4571,
       "url": "https://www.youtube.com/shorts/BJtq-fn_pQE"
     },
     {
       "id": "CPWcc_JMQmM",
       "title": "Il rigore più FOLLE della storia: così nacque il CUCCHIAIO 🥄⚽ #shorts",
       "published": "2026-11-30T19:30:19+00:00",
-      "views": 5702,
+      "views": 5707,
       "url": "https://www.youtube.com/shorts/CPWcc_JMQmM"
     },
     {
       "id": "oxEq8UC7y6M",
       "title": "Il TRADITORE: al Camp Nou gli lanciarono una testa di maiale 🐷⚽ #shorts",
       "published": "2026-11-30T16:30:22+00:00",
-      "views": 6592,
+      "views": 6595,
       "url": "https://www.youtube.com/shorts/oxEq8UC7y6M"
     },
     {
       "id": "fOisV46nU-s",
       "title": "Partita sospesa… ma il portiere restò in porta 15 minuti 🌫️🧤 #shorts",
       "published": "2026-11-30T13:30:39+00:00",
-      "views": 11768,
+      "views": 11771,
       "url": "https://www.youtube.com/shorts/fOisV46nU-s"
     },
     {
       "id": "53IdsKsi6qk",
       "title": "149-0: la partita più assurda della storia, TUTTA di autogol 🤯 #shorts",
       "published": "2026-11-30T10:30:29+00:00",
-      "views": 29878,
+      "views": 29879,
       "url": "https://www.youtube.com/shorts/53IdsKsi6qk"
     },
     {
