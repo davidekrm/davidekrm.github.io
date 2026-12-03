@@ -2,13 +2,13 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-03T14:19:57.517Z",
+  "updatedAt": "2026-12-03T20:01:11.719Z",
   "videos": [
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 3702,
+      "views": 4078,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -22,7 +22,7 @@ window.DKRM_VIDEOS = {
       "id": "iafYI9wrhdk",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10",
       "published": "2026-11-26T13:05:20+00:00",
-      "views": 444,
+      "views": 450,
       "url": "https://www.youtube.com/watch?v=iafYI9wrhdk"
     },
     {
@@ -91,88 +91,88 @@ window.DKRM_VIDEOS = {
   ],
   "shorts": [
     {
+      "id": "KdFWlbg5YNU",
+      "title": "La Coppa del Mondo è sopravvissuta alla guerra… SOTTO UN LETTO 🏆🛏️ #shorts",
+      "published": "2026-12-03T19:30:15+00:00",
+      "views": 521,
+      "url": "https://www.youtube.com/shorts/KdFWlbg5YNU"
+    },
+    {
+      "id": "4N4wNSfS55E",
+      "title": "Il rigore che ha spezzato il cuore dell'Italia 💔⚽ #shorts",
+      "published": "2026-12-03T16:30:32+00:00",
+      "views": 2319,
+      "url": "https://www.youtube.com/shorts/4N4wNSfS55E"
+    },
+    {
       "id": "FxVESgImRLA",
       "title": "93.20: il gol che rubò il titolo allo United all'ultimo secondo 😱⚽ #shorts",
       "published": "2026-12-03T13:30:07+00:00",
-      "views": 1068,
+      "views": 11172,
       "url": "https://www.youtube.com/shorts/FxVESgImRLA"
     },
     {
       "id": "0DV_2CzKW_Y",
       "title": "4 rigori parati su 4 in una finale… poi il DESTINO 🧤💔 #shorts",
       "published": "2026-12-03T10:30:14+00:00",
-      "views": 1034,
+      "views": 2418,
       "url": "https://www.youtube.com/shorts/0DV_2CzKW_Y"
     },
     {
       "id": "ZPcokqrIQ70",
       "title": "La MANO DI DIO e il GOL DEL SECOLO… nella stessa partita 🤯⚽ #shorts",
       "published": "2026-12-02T19:30:10+00:00",
-      "views": 19926,
+      "views": 29510,
       "url": "https://www.youtube.com/shorts/ZPcokqrIQ70"
     },
     {
       "id": "wOgBXbN71QU",
       "title": "Studenti contro la squadra più forte del mondo: il MIRACOLO 🏒🇺🇸 #shorts",
       "published": "2026-12-02T16:30:24+00:00",
-      "views": 934,
+      "views": 965,
       "url": "https://www.youtube.com/shorts/wOgBXbN71QU"
     },
     {
       "id": "IP_c2UtH1Jo",
       "title": "Arrivò PRIMO alla maratona olimpica… ma lo squalificarono 🏃‍♂️🏆 #shorts",
       "published": "2026-12-02T13:30:11+00:00",
-      "views": 1899,
+      "views": 2035,
       "url": "https://www.youtube.com/shorts/IP_c2UtH1Jo"
     },
     {
       "id": "QawK3egkxI4",
       "title": "Il Grande Torino e il giocatore che non salì su quell'aereo 🕊️ #shorts",
       "published": "2026-12-02T10:30:24+00:00",
-      "views": 3972,
+      "views": 4445,
       "url": "https://www.youtube.com/shorts/QawK3egkxI4"
     },
     {
       "id": "nnTqmW10eKc",
       "title": "L'ULTIMA partita di Zidane finì con una TESTATA 😱🏆 #shorts",
       "published": "2026-12-01T16:30:38+00:00",
-      "views": 38931,
+      "views": 39126,
       "url": "https://www.youtube.com/shorts/nnTqmW10eKc"
     },
     {
       "id": "r-uywRiWKzI",
       "title": "Il CALCIO VOLANTE di Cantona… e la vendetta perfetta 🦅⚽ #shorts",
       "published": "2026-12-01T13:30:38+00:00",
-      "views": 8441,
+      "views": 8716,
       "url": "https://www.youtube.com/shorts/r-uywRiWKzI"
     },
     {
       "id": "BJtq-fn_pQE",
       "title": "Cavallo Pazzo in Serie A 🐎⚽ #calcio #meme #acmilan #cavallopazzo #rabiot #goviral #football  #seriea",
       "published": "2026-12-01T09:00:07+00:00",
-      "views": 4790,
+      "views": 5171,
       "url": "https://www.youtube.com/shorts/BJtq-fn_pQE"
     },
     {
       "id": "CPWcc_JMQmM",
       "title": "Il rigore più FOLLE della storia: così nacque il CUCCHIAIO 🥄⚽ #shorts",
       "published": "2026-11-30T19:30:19+00:00",
-      "views": 5820,
+      "views": 6037,
       "url": "https://www.youtube.com/shorts/CPWcc_JMQmM"
-    },
-    {
-      "id": "oxEq8UC7y6M",
-      "title": "Il TRADITORE: al Camp Nou gli lanciarono una testa di maiale 🐷⚽ #shorts",
-      "published": "2026-11-30T16:30:22+00:00",
-      "views": 6687,
-      "url": "https://www.youtube.com/shorts/oxEq8UC7y6M"
-    },
-    {
-      "id": "fOisV46nU-s",
-      "title": "Partita sospesa… ma il portiere restò in porta 15 minuti 🌫️🧤 #shorts",
-      "published": "2026-11-30T13:30:39+00:00",
-      "views": 11970,
-      "url": "https://www.youtube.com/shorts/fOisV46nU-s"
     }
   ]
 };
