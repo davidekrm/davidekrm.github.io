@@ -2,13 +2,13 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-04T13:28:30.199Z",
+  "updatedAt": "2026-12-04T19:15:02.858Z",
   "videos": [
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 4514,
+      "views": 4569,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -91,88 +91,88 @@ window.DKRM_VIDEOS = {
   ],
   "shorts": [
     {
+      "id": "IliXaFyMC9w",
+      "title": "l colpo dello SCORPIONE… e il dettaglio che nessuno ricorda 🦂⚽ #shorts",
+      "published": "2026-12-04T16:30:28+00:00",
+      "views": 2325,
+      "url": "https://www.youtube.com/shorts/IliXaFyMC9w"
+    },
+    {
+      "id": "S7SnB3umTLg",
+      "title": "L'Inter è nata da una LITE dentro il Milan ⚫🔵🔴 #shorts",
+      "published": "2026-12-04T13:30:30+00:00",
+      "views": 3941,
+      "url": "https://www.youtube.com/shorts/S7SnB3umTLg"
+    },
+    {
       "id": "GJVvNOqWpQA",
       "title": "Il calcio di RIGORE l'ha inventato… un PORTIERE 🧤😳 #shorts",
       "published": "2026-12-04T10:30:14+00:00",
-      "views": 1282,
+      "views": 4945,
       "url": "https://www.youtube.com/shorts/GJVvNOqWpQA"
     },
     {
       "id": "KdFWlbg5YNU",
       "title": "La Coppa del Mondo è sopravvissuta alla guerra… SOTTO UN LETTO 🏆🛏️ #shorts",
       "published": "2026-12-03T19:30:15+00:00",
-      "views": 2483,
+      "views": 3281,
       "url": "https://www.youtube.com/shorts/KdFWlbg5YNU"
     },
     {
       "id": "4N4wNSfS55E",
       "title": "Il rigore che ha spezzato il cuore dell'Italia 💔⚽ #shorts",
       "published": "2026-12-03T16:30:32+00:00",
-      "views": 6158,
+      "views": 7062,
       "url": "https://www.youtube.com/shorts/4N4wNSfS55E"
     },
     {
       "id": "FxVESgImRLA",
       "title": "93.20: il gol che rubò il titolo allo United all'ultimo secondo 😱⚽ #shorts",
       "published": "2026-12-03T13:30:07+00:00",
-      "views": 27291,
+      "views": 27958,
       "url": "https://www.youtube.com/shorts/FxVESgImRLA"
     },
     {
       "id": "0DV_2CzKW_Y",
       "title": "4 rigori parati su 4 in una finale… poi il DESTINO 🧤💔 #shorts",
       "published": "2026-12-03T10:30:14+00:00",
-      "views": 4591,
+      "views": 5121,
       "url": "https://www.youtube.com/shorts/0DV_2CzKW_Y"
     },
     {
       "id": "ZPcokqrIQ70",
       "title": "La MANO DI DIO e il GOL DEL SECOLO… nella stessa partita 🤯⚽ #shorts",
       "published": "2026-12-02T19:30:10+00:00",
-      "views": 40359,
+      "views": 40986,
       "url": "https://www.youtube.com/shorts/ZPcokqrIQ70"
     },
     {
       "id": "wOgBXbN71QU",
       "title": "Studenti contro la squadra più forte del mondo: il MIRACOLO 🏒🇺🇸 #shorts",
       "published": "2026-12-02T16:30:24+00:00",
-      "views": 1106,
+      "views": 1122,
       "url": "https://www.youtube.com/shorts/wOgBXbN71QU"
     },
     {
       "id": "IP_c2UtH1Jo",
       "title": "Arrivò PRIMO alla maratona olimpica… ma lo squalificarono 🏃‍♂️🏆 #shorts",
       "published": "2026-12-02T13:30:11+00:00",
-      "views": 2250,
+      "views": 2386,
       "url": "https://www.youtube.com/shorts/IP_c2UtH1Jo"
     },
     {
       "id": "QawK3egkxI4",
       "title": "Il Grande Torino e il giocatore che non salì su quell'aereo 🕊️ #shorts",
       "published": "2026-12-02T10:30:24+00:00",
-      "views": 5087,
+      "views": 5388,
       "url": "https://www.youtube.com/shorts/QawK3egkxI4"
     },
     {
       "id": "nnTqmW10eKc",
       "title": "L'ULTIMA partita di Zidane finì con una TESTATA 😱🏆 #shorts",
       "published": "2026-12-01T16:30:38+00:00",
-      "views": 39510,
+      "views": 39539,
       "url": "https://www.youtube.com/shorts/nnTqmW10eKc"
-    },
-    {
-      "id": "r-uywRiWKzI",
-      "title": "Il CALCIO VOLANTE di Cantona… e la vendetta perfetta 🦅⚽ #shorts",
-      "published": "2026-12-01T13:30:38+00:00",
-      "views": 9070,
-      "url": "https://www.youtube.com/shorts/r-uywRiWKzI"
-    },
-    {
-      "id": "BJtq-fn_pQE",
-      "title": "Cavallo Pazzo in Serie A 🐎⚽ #calcio #meme #acmilan #cavallopazzo #rabiot #goviral #football  #seriea",
-      "published": "2026-12-01T09:00:07+00:00",
-      "views": 5554,
-      "url": "https://www.youtube.com/shorts/BJtq-fn_pQE"
     }
   ]
 };
