@@ -2,13 +2,13 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-05T01:31:54.683Z",
+  "updatedAt": "2026-12-05T07:20:24.247Z",
   "videos": [
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 4731,
+      "views": 4742,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -94,84 +94,84 @@ window.DKRM_VIDEOS = {
       "id": "c2Xjo7tUsUM",
       "title": "Il gol NON DATO che ha cambiato il calcio per sempre 👻⚽ #shorts",
       "published": "2026-12-04T19:30:20+00:00",
-      "views": 2954,
+      "views": 3007,
       "url": "https://www.youtube.com/shorts/c2Xjo7tUsUM"
     },
     {
       "id": "IliXaFyMC9w",
       "title": "l colpo dello SCORPIONE… e il dettaglio che nessuno ricorda 🦂⚽ #shorts",
       "published": "2026-12-04T16:30:28+00:00",
-      "views": 5343,
+      "views": 5389,
       "url": "https://www.youtube.com/shorts/IliXaFyMC9w"
     },
     {
       "id": "S7SnB3umTLg",
       "title": "L'Inter è nata da una LITE dentro il Milan ⚫🔵🔴 #shorts",
       "published": "2026-12-04T13:30:30+00:00",
-      "views": 16817,
+      "views": 17869,
       "url": "https://www.youtube.com/shorts/S7SnB3umTLg"
     },
     {
       "id": "GJVvNOqWpQA",
       "title": "Il calcio di RIGORE l'ha inventato… un PORTIERE 🧤😳 #shorts",
       "published": "2026-12-04T10:30:14+00:00",
-      "views": 21443,
+      "views": 22060,
       "url": "https://www.youtube.com/shorts/GJVvNOqWpQA"
     },
     {
       "id": "KdFWlbg5YNU",
       "title": "La Coppa del Mondo è sopravvissuta alla guerra… SOTTO UN LETTO 🏆🛏️ #shorts",
       "published": "2026-12-03T19:30:15+00:00",
-      "views": 4590,
+      "views": 4598,
       "url": "https://www.youtube.com/shorts/KdFWlbg5YNU"
     },
     {
       "id": "4N4wNSfS55E",
       "title": "Il rigore che ha spezzato il cuore dell'Italia 💔⚽ #shorts",
       "published": "2026-12-03T16:30:32+00:00",
-      "views": 8586,
+      "views": 8591,
       "url": "https://www.youtube.com/shorts/4N4wNSfS55E"
     },
     {
       "id": "FxVESgImRLA",
       "title": "93.20: il gol che rubò il titolo allo United all'ultimo secondo 😱⚽ #shorts",
       "published": "2026-12-03T13:30:07+00:00",
-      "views": 28537,
+      "views": 28618,
       "url": "https://www.youtube.com/shorts/FxVESgImRLA"
     },
     {
       "id": "0DV_2CzKW_Y",
       "title": "4 rigori parati su 4 in una finale… poi il DESTINO 🧤💔 #shorts",
       "published": "2026-12-03T10:30:14+00:00",
-      "views": 5728,
+      "views": 5772,
       "url": "https://www.youtube.com/shorts/0DV_2CzKW_Y"
     },
     {
       "id": "ZPcokqrIQ70",
       "title": "La MANO DI DIO e il GOL DEL SECOLO… nella stessa partita 🤯⚽ #shorts",
       "published": "2026-12-02T19:30:10+00:00",
-      "views": 41853,
+      "views": 41894,
       "url": "https://www.youtube.com/shorts/ZPcokqrIQ70"
     },
     {
       "id": "wOgBXbN71QU",
       "title": "Studenti contro la squadra più forte del mondo: il MIRACOLO 🏒🇺🇸 #shorts",
       "published": "2026-12-02T16:30:24+00:00",
-      "views": 1201,
+      "views": 1202,
       "url": "https://www.youtube.com/shorts/wOgBXbN71QU"
     },
     {
       "id": "IP_c2UtH1Jo",
       "title": "Arrivò PRIMO alla maratona olimpica… ma lo squalificarono 🏃‍♂️🏆 #shorts",
       "published": "2026-12-02T13:30:11+00:00",
-      "views": 2638,
+      "views": 2640,
       "url": "https://www.youtube.com/shorts/IP_c2UtH1Jo"
     },
     {
       "id": "QawK3egkxI4",
       "title": "Il Grande Torino e il giocatore che non salì su quell'aereo 🕊️ #shorts",
       "published": "2026-12-02T10:30:24+00:00",
-      "views": 6143,
+      "views": 6214,
       "url": "https://www.youtube.com/shorts/QawK3egkxI4"
     }
   ]
