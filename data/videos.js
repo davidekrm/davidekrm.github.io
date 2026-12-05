@@ -2,13 +2,13 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-05T13:10:28.365Z",
+  "updatedAt": "2026-12-05T18:59:16.285Z",
   "videos": [
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 4783,
+      "views": 4839,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -22,7 +22,7 @@ window.DKRM_VIDEOS = {
       "id": "iafYI9wrhdk",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10",
       "published": "2026-11-26T13:05:20+00:00",
-      "views": 493,
+      "views": 494,
       "url": "https://www.youtube.com/watch?v=iafYI9wrhdk"
     },
     {
@@ -91,88 +91,88 @@ window.DKRM_VIDEOS = {
   ],
   "shorts": [
     {
+      "id": "XQhEbp2pKvs",
+      "title": "5 cose che non sapevi su Patrizio Official 🤯✨",
+      "published": "2026-12-05T16:42:28+00:00",
+      "views": 888,
+      "url": "https://www.youtube.com/shorts/XQhEbp2pKvs"
+    },
+    {
+      "id": "CX5jZIZyw2A",
+      "title": "La punizione di Roberto Carlos che ha fatto impazzire i FISICI 🌀⚽ #shorts",
+      "published": "2026-12-05T16:30:16+00:00",
+      "views": 1330,
+      "url": "https://www.youtube.com/shorts/CX5jZIZyw2A"
+    },
+    {
+      "id": "LqYj-MVScRo",
+      "title": "10 cose strane su Balotelli che non ti aspetti 🤯⚽ #shorts #balotelli #10cosestrane",
+      "published": "2026-12-05T13:35:29+00:00",
+      "views": 4726,
+      "url": "https://www.youtube.com/shorts/LqYj-MVScRo"
+    },
+    {
       "id": "cXp0faR8JgE",
       "title": "Il presidente UEFA si PERSE la rimonta più folle della Champions 😱🏆 #shorts",
       "published": "2026-12-05T10:30:03+00:00",
-      "views": 1245,
+      "views": 4373,
       "url": "https://www.youtube.com/shorts/cXp0faR8JgE"
     },
     {
       "id": "c2Xjo7tUsUM",
       "title": "Il gol NON DATO che ha cambiato il calcio per sempre 👻⚽ #shorts",
       "published": "2026-12-04T19:30:20+00:00",
-      "views": 4314,
+      "views": 5345,
       "url": "https://www.youtube.com/shorts/c2Xjo7tUsUM"
     },
     {
       "id": "IliXaFyMC9w",
       "title": "l colpo dello SCORPIONE… e il dettaglio che nessuno ricorda 🦂⚽ #shorts",
       "published": "2026-12-04T16:30:28+00:00",
-      "views": 6091,
+      "views": 7368,
       "url": "https://www.youtube.com/shorts/IliXaFyMC9w"
     },
     {
       "id": "S7SnB3umTLg",
       "title": "L'Inter è nata da una LITE dentro il Milan ⚫🔵🔴 #shorts",
       "published": "2026-12-04T13:30:30+00:00",
-      "views": 23156,
+      "views": 27230,
       "url": "https://www.youtube.com/shorts/S7SnB3umTLg"
     },
     {
       "id": "GJVvNOqWpQA",
       "title": "Il calcio di RIGORE l'ha inventato… un PORTIERE 🧤😳 #shorts",
       "published": "2026-12-04T10:30:14+00:00",
-      "views": 32156,
+      "views": 33050,
       "url": "https://www.youtube.com/shorts/GJVvNOqWpQA"
     },
     {
       "id": "KdFWlbg5YNU",
       "title": "La Coppa del Mondo è sopravvissuta alla guerra… SOTTO UN LETTO 🏆🛏️ #shorts",
       "published": "2026-12-03T19:30:15+00:00",
-      "views": 4923,
+      "views": 5355,
       "url": "https://www.youtube.com/shorts/KdFWlbg5YNU"
     },
     {
       "id": "4N4wNSfS55E",
       "title": "Il rigore che ha spezzato il cuore dell'Italia 💔⚽ #shorts",
       "published": "2026-12-03T16:30:32+00:00",
-      "views": 9058,
+      "views": 9677,
       "url": "https://www.youtube.com/shorts/4N4wNSfS55E"
     },
     {
       "id": "FxVESgImRLA",
       "title": "93.20: il gol che rubò il titolo allo United all'ultimo secondo 😱⚽ #shorts",
       "published": "2026-12-03T13:30:07+00:00",
-      "views": 28696,
+      "views": 28906,
       "url": "https://www.youtube.com/shorts/FxVESgImRLA"
     },
     {
       "id": "0DV_2CzKW_Y",
       "title": "4 rigori parati su 4 in una finale… poi il DESTINO 🧤💔 #shorts",
       "published": "2026-12-03T10:30:14+00:00",
-      "views": 5995,
+      "views": 6348,
       "url": "https://www.youtube.com/shorts/0DV_2CzKW_Y"
-    },
-    {
-      "id": "ZPcokqrIQ70",
-      "title": "La MANO DI DIO e il GOL DEL SECOLO… nella stessa partita 🤯⚽ #shorts",
-      "published": "2026-12-02T19:30:10+00:00",
-      "views": 42066,
-      "url": "https://www.youtube.com/shorts/ZPcokqrIQ70"
-    },
-    {
-      "id": "wOgBXbN71QU",
-      "title": "Studenti contro la squadra più forte del mondo: il MIRACOLO 🏒🇺🇸 #shorts",
-      "published": "2026-12-02T16:30:24+00:00",
-      "views": 1231,
-      "url": "https://www.youtube.com/shorts/wOgBXbN71QU"
-    },
-    {
-      "id": "IP_c2UtH1Jo",
-      "title": "Arrivò PRIMO alla maratona olimpica… ma lo squalificarono 🏃‍♂️🏆 #shorts",
-      "published": "2026-12-02T13:30:11+00:00",
-      "views": 2745,
-      "url": "https://www.youtube.com/shorts/IP_c2UtH1Jo"
     }
   ]
 };
