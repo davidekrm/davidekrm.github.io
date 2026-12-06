@@ -2,34 +2,34 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-05T18:59:16.285Z",
+  "updatedAt": "2026-12-06T01:18:10.520Z",
   "videos": [
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 4839,
+      "views": 4944,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
       "id": "zYXTg08r1vs",
       "title": "Il Sistema Nascosto Che Muove il Calcio (e Ti Fa Pagare)",
       "published": "2026-11-27T16:32:07+00:00",
-      "views": 154,
+      "views": 158,
       "url": "https://www.youtube.com/watch?v=zYXTg08r1vs"
     },
     {
       "id": "iafYI9wrhdk",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10",
       "published": "2026-11-26T13:05:20+00:00",
-      "views": 494,
+      "views": 505,
       "url": "https://www.youtube.com/watch?v=iafYI9wrhdk"
     },
     {
       "id": "Fm1SYSZiF1Q",
       "title": "CR #9 - DISASTRO IN PISTA: CI SIAMO SCHIANTATI? 😱 ( FINITO MALE)",
       "published": "2026-01-06T01:34:43+00:00",
-      "views": 993,
+      "views": 994,
       "url": "https://www.youtube.com/watch?v=Fm1SYSZiF1Q"
     },
     {
@@ -91,88 +91,88 @@ window.DKRM_VIDEOS = {
   ],
   "shorts": [
     {
+      "id": "vfAWQ_V_Uyo",
+      "title": "4-4 #calcio #marza #seriea #frosinone #inter #trending #shorts",
+      "published": "2026-12-05T19:38:06+00:00",
+      "views": 2430,
+      "url": "https://www.youtube.com/shorts/vfAWQ_V_Uyo"
+    },
+    {
+      "id": "s5fxeHa1hW8",
+      "title": "5 GOL in 9 MINUTI entrando dalla panchina: la follia di Lewandowski 🔥⚽ #shorts",
+      "published": "2026-12-05T19:30:17+00:00",
+      "views": 4637,
+      "url": "https://www.youtube.com/shorts/s5fxeHa1hW8"
+    },
+    {
       "id": "XQhEbp2pKvs",
       "title": "5 cose che non sapevi su Patrizio Official 🤯✨",
       "published": "2026-12-05T16:42:28+00:00",
-      "views": 888,
+      "views": 1587,
       "url": "https://www.youtube.com/shorts/XQhEbp2pKvs"
     },
     {
       "id": "CX5jZIZyw2A",
       "title": "La punizione di Roberto Carlos che ha fatto impazzire i FISICI 🌀⚽ #shorts",
       "published": "2026-12-05T16:30:16+00:00",
-      "views": 1330,
+      "views": 3449,
       "url": "https://www.youtube.com/shorts/CX5jZIZyw2A"
     },
     {
       "id": "LqYj-MVScRo",
       "title": "10 cose strane su Balotelli che non ti aspetti 🤯⚽ #shorts #balotelli #10cosestrane",
       "published": "2026-12-05T13:35:29+00:00",
-      "views": 4726,
+      "views": 17180,
       "url": "https://www.youtube.com/shorts/LqYj-MVScRo"
     },
     {
       "id": "cXp0faR8JgE",
       "title": "Il presidente UEFA si PERSE la rimonta più folle della Champions 😱🏆 #shorts",
       "published": "2026-12-05T10:30:03+00:00",
-      "views": 4373,
+      "views": 9044,
       "url": "https://www.youtube.com/shorts/cXp0faR8JgE"
     },
     {
       "id": "c2Xjo7tUsUM",
       "title": "Il gol NON DATO che ha cambiato il calcio per sempre 👻⚽ #shorts",
       "published": "2026-12-04T19:30:20+00:00",
-      "views": 5345,
+      "views": 5825,
       "url": "https://www.youtube.com/shorts/c2Xjo7tUsUM"
     },
     {
       "id": "IliXaFyMC9w",
       "title": "l colpo dello SCORPIONE… e il dettaglio che nessuno ricorda 🦂⚽ #shorts",
       "published": "2026-12-04T16:30:28+00:00",
-      "views": 7368,
+      "views": 8242,
       "url": "https://www.youtube.com/shorts/IliXaFyMC9w"
     },
     {
       "id": "S7SnB3umTLg",
       "title": "L'Inter è nata da una LITE dentro il Milan ⚫🔵🔴 #shorts",
       "published": "2026-12-04T13:30:30+00:00",
-      "views": 27230,
+      "views": 28882,
       "url": "https://www.youtube.com/shorts/S7SnB3umTLg"
     },
     {
       "id": "GJVvNOqWpQA",
       "title": "Il calcio di RIGORE l'ha inventato… un PORTIERE 🧤😳 #shorts",
       "published": "2026-12-04T10:30:14+00:00",
-      "views": 33050,
+      "views": 33291,
       "url": "https://www.youtube.com/shorts/GJVvNOqWpQA"
     },
     {
       "id": "KdFWlbg5YNU",
       "title": "La Coppa del Mondo è sopravvissuta alla guerra… SOTTO UN LETTO 🏆🛏️ #shorts",
       "published": "2026-12-03T19:30:15+00:00",
-      "views": 5355,
+      "views": 6098,
       "url": "https://www.youtube.com/shorts/KdFWlbg5YNU"
     },
     {
       "id": "4N4wNSfS55E",
       "title": "Il rigore che ha spezzato il cuore dell'Italia 💔⚽ #shorts",
       "published": "2026-12-03T16:30:32+00:00",
-      "views": 9677,
+      "views": 9864,
       "url": "https://www.youtube.com/shorts/4N4wNSfS55E"
-    },
-    {
-      "id": "FxVESgImRLA",
-      "title": "93.20: il gol che rubò il titolo allo United all'ultimo secondo 😱⚽ #shorts",
-      "published": "2026-12-03T13:30:07+00:00",
-      "views": 28906,
-      "url": "https://www.youtube.com/shorts/FxVESgImRLA"
-    },
-    {
-      "id": "0DV_2CzKW_Y",
-      "title": "4 rigori parati su 4 in una finale… poi il DESTINO 🧤💔 #shorts",
-      "published": "2026-12-03T10:30:14+00:00",
-      "views": 6348,
-      "url": "https://www.youtube.com/shorts/0DV_2CzKW_Y"
     }
   ]
 };
