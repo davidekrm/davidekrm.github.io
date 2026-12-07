@@ -2,20 +2,20 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-07T01:21:57.388Z",
+  "updatedAt": "2026-12-07T07:44:11.407Z",
   "videos": [
     {
       "id": "BMaJ_gmxF2E",
       "title": "Ruben Amorim Ha Cambiato Il Milan Per Sempre.",
       "published": "2026-12-06T14:19:34+00:00",
-      "views": 46,
+      "views": 68,
       "url": "https://www.youtube.com/watch?v=BMaJ_gmxF2E"
     },
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 5102,
+      "views": 5124,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -94,84 +94,84 @@ window.DKRM_VIDEOS = {
       "id": "eLMBo24_dDI",
       "title": "Ha segnato Varela 🪄🇵🇹 #ilpancio #varela #monza #como #seriea #trend #calcio #edit #monzacomo",
       "published": "2026-12-06T15:41:21+00:00",
-      "views": 3059,
+      "views": 3531,
       "url": "https://www.youtube.com/shorts/eLMBo24_dDI"
     },
     {
       "id": "vfAWQ_V_Uyo",
       "title": "4-4 #calcio #marza #seriea #frosinone #inter #trending #shorts",
       "published": "2026-12-05T19:38:06+00:00",
-      "views": 5245,
+      "views": 5300,
       "url": "https://www.youtube.com/shorts/vfAWQ_V_Uyo"
     },
     {
       "id": "s5fxeHa1hW8",
       "title": "5 GOL in 9 MINUTI entrando dalla panchina: la follia di Lewandowski 🔥⚽ #shorts",
       "published": "2026-12-05T19:30:17+00:00",
-      "views": 14832,
+      "views": 14862,
       "url": "https://www.youtube.com/shorts/s5fxeHa1hW8"
     },
     {
       "id": "XQhEbp2pKvs",
       "title": "5 cose che non sapevi su Patrizio Official 🤯✨",
       "published": "2026-12-05T16:42:28+00:00",
-      "views": 3494,
+      "views": 3536,
       "url": "https://www.youtube.com/shorts/XQhEbp2pKvs"
     },
     {
       "id": "CX5jZIZyw2A",
       "title": "La punizione di Roberto Carlos che ha fatto impazzire i FISICI 🌀⚽ #shorts",
       "published": "2026-12-05T16:30:16+00:00",
-      "views": 6477,
+      "views": 6500,
       "url": "https://www.youtube.com/shorts/CX5jZIZyw2A"
     },
     {
       "id": "LqYj-MVScRo",
       "title": "10 cose strane su Balotelli che non ti aspetti 🤯⚽ #shorts #balotelli #10cosestrane",
       "published": "2026-12-05T13:35:29+00:00",
-      "views": 29263,
+      "views": 29290,
       "url": "https://www.youtube.com/shorts/LqYj-MVScRo"
     },
     {
       "id": "cXp0faR8JgE",
       "title": "Il presidente UEFA si PERSE la rimonta più folle della Champions 😱🏆 #shorts",
       "published": "2026-12-05T10:30:03+00:00",
-      "views": 12572,
+      "views": 12626,
       "url": "https://www.youtube.com/shorts/cXp0faR8JgE"
     },
     {
       "id": "c2Xjo7tUsUM",
       "title": "Il gol NON DATO che ha cambiato il calcio per sempre 👻⚽ #shorts",
       "published": "2026-12-04T19:30:20+00:00",
-      "views": 6755,
+      "views": 6772,
       "url": "https://www.youtube.com/shorts/c2Xjo7tUsUM"
     },
     {
       "id": "IliXaFyMC9w",
       "title": "l colpo dello SCORPIONE… e il dettaglio che nessuno ricorda 🦂⚽ #shorts",
       "published": "2026-12-04T16:30:28+00:00",
-      "views": 9116,
+      "views": 9181,
       "url": "https://www.youtube.com/shorts/IliXaFyMC9w"
     },
     {
       "id": "S7SnB3umTLg",
       "title": "L'Inter è nata da una LITE dentro il Milan ⚫🔵🔴 #shorts",
       "published": "2026-12-04T13:30:30+00:00",
-      "views": 29937,
+      "views": 29973,
       "url": "https://www.youtube.com/shorts/S7SnB3umTLg"
     },
     {
       "id": "GJVvNOqWpQA",
       "title": "Il calcio di RIGORE l'ha inventato… un PORTIERE 🧤😳 #shorts",
       "published": "2026-12-04T10:30:14+00:00",
-      "views": 33420,
+      "views": 33495,
       "url": "https://www.youtube.com/shorts/GJVvNOqWpQA"
     },
     {
       "id": "KdFWlbg5YNU",
       "title": "La Coppa del Mondo è sopravvissuta alla guerra… SOTTO UN LETTO 🏆🛏️ #shorts",
       "published": "2026-12-03T19:30:15+00:00",
-      "views": 7036,
+      "views": 7237,
       "url": "https://www.youtube.com/shorts/KdFWlbg5YNU"
     }
   ]
