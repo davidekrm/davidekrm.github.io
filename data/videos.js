@@ -2,20 +2,20 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-07T07:44:11.407Z",
+  "updatedAt": "2026-12-07T13:28:50.848Z",
   "videos": [
     {
       "id": "BMaJ_gmxF2E",
       "title": "Ruben Amorim Ha Cambiato Il Milan Per Sempre.",
       "published": "2026-12-06T14:19:34+00:00",
-      "views": 68,
+      "views": 210,
       "url": "https://www.youtube.com/watch?v=BMaJ_gmxF2E"
     },
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 5124,
+      "views": 5144,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -29,7 +29,7 @@ window.DKRM_VIDEOS = {
       "id": "iafYI9wrhdk",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10",
       "published": "2026-11-26T13:05:20+00:00",
-      "views": 520,
+      "views": 522,
       "url": "https://www.youtube.com/watch?v=iafYI9wrhdk"
     },
     {
@@ -91,88 +91,88 @@ window.DKRM_VIDEOS = {
   ],
   "shorts": [
     {
+      "id": "_rYMxE7LwBs",
+      "title": "Cosa potevi essere Rafa... 💔🇵🇹 #leão #acmilan  #immensamente #perte #trend #shorts",
+      "published": "2026-12-07T13:00:31+00:00",
+      "views": 484,
+      "url": "https://www.youtube.com/shorts/_rYMxE7LwBs"
+    },
+    {
       "id": "eLMBo24_dDI",
       "title": "Ha segnato Varela 🪄🇵🇹 #ilpancio #varela #monza #como #seriea #trend #calcio #edit #monzacomo",
       "published": "2026-12-06T15:41:21+00:00",
-      "views": 3531,
+      "views": 12739,
       "url": "https://www.youtube.com/shorts/eLMBo24_dDI"
     },
     {
       "id": "vfAWQ_V_Uyo",
       "title": "4-4 #calcio #marza #seriea #frosinone #inter #trending #shorts",
       "published": "2026-12-05T19:38:06+00:00",
-      "views": 5300,
+      "views": 5615,
       "url": "https://www.youtube.com/shorts/vfAWQ_V_Uyo"
     },
     {
       "id": "s5fxeHa1hW8",
       "title": "5 GOL in 9 MINUTI entrando dalla panchina: la follia di Lewandowski 🔥⚽ #shorts",
       "published": "2026-12-05T19:30:17+00:00",
-      "views": 14862,
+      "views": 16287,
       "url": "https://www.youtube.com/shorts/s5fxeHa1hW8"
     },
     {
       "id": "XQhEbp2pKvs",
       "title": "5 cose che non sapevi su Patrizio Official 🤯✨",
       "published": "2026-12-05T16:42:28+00:00",
-      "views": 3536,
+      "views": 4391,
       "url": "https://www.youtube.com/shorts/XQhEbp2pKvs"
     },
     {
       "id": "CX5jZIZyw2A",
       "title": "La punizione di Roberto Carlos che ha fatto impazzire i FISICI 🌀⚽ #shorts",
       "published": "2026-12-05T16:30:16+00:00",
-      "views": 6500,
+      "views": 7100,
       "url": "https://www.youtube.com/shorts/CX5jZIZyw2A"
     },
     {
       "id": "LqYj-MVScRo",
       "title": "10 cose strane su Balotelli che non ti aspetti 🤯⚽ #shorts #balotelli #10cosestrane",
       "published": "2026-12-05T13:35:29+00:00",
-      "views": 29290,
+      "views": 29805,
       "url": "https://www.youtube.com/shorts/LqYj-MVScRo"
     },
     {
       "id": "cXp0faR8JgE",
       "title": "Il presidente UEFA si PERSE la rimonta più folle della Champions 😱🏆 #shorts",
       "published": "2026-12-05T10:30:03+00:00",
-      "views": 12626,
+      "views": 13287,
       "url": "https://www.youtube.com/shorts/cXp0faR8JgE"
     },
     {
       "id": "c2Xjo7tUsUM",
       "title": "Il gol NON DATO che ha cambiato il calcio per sempre 👻⚽ #shorts",
       "published": "2026-12-04T19:30:20+00:00",
-      "views": 6772,
+      "views": 6847,
       "url": "https://www.youtube.com/shorts/c2Xjo7tUsUM"
     },
     {
       "id": "IliXaFyMC9w",
       "title": "l colpo dello SCORPIONE… e il dettaglio che nessuno ricorda 🦂⚽ #shorts",
       "published": "2026-12-04T16:30:28+00:00",
-      "views": 9181,
+      "views": 9189,
       "url": "https://www.youtube.com/shorts/IliXaFyMC9w"
     },
     {
       "id": "S7SnB3umTLg",
       "title": "L'Inter è nata da una LITE dentro il Milan ⚫🔵🔴 #shorts",
       "published": "2026-12-04T13:30:30+00:00",
-      "views": 29973,
+      "views": 30044,
       "url": "https://www.youtube.com/shorts/S7SnB3umTLg"
     },
     {
       "id": "GJVvNOqWpQA",
       "title": "Il calcio di RIGORE l'ha inventato… un PORTIERE 🧤😳 #shorts",
       "published": "2026-12-04T10:30:14+00:00",
-      "views": 33495,
+      "views": 33569,
       "url": "https://www.youtube.com/shorts/GJVvNOqWpQA"
-    },
-    {
-      "id": "KdFWlbg5YNU",
-      "title": "La Coppa del Mondo è sopravvissuta alla guerra… SOTTO UN LETTO 🏆🛏️ #shorts",
-      "published": "2026-12-03T19:30:15+00:00",
-      "views": 7237,
-      "url": "https://www.youtube.com/shorts/KdFWlbg5YNU"
     }
   ]
 };
