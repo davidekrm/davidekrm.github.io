@@ -2,27 +2,27 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-11T19:31:12.789Z",
+  "updatedAt": "2026-12-12T01:44:10.691Z",
   "videos": [
     {
       "id": "5vjF5cKQpc0",
       "title": "Lo Scudetto Si Decide A Roma.",
       "published": "2026-12-08T13:00:04+00:00",
-      "views": 384,
+      "views": 427,
       "url": "https://www.youtube.com/watch?v=5vjF5cKQpc0"
     },
     {
       "id": "BMaJ_gmxF2E",
       "title": "Ruben Amorim Ha Cambiato Il Milan Per Sempre.",
       "published": "2026-12-06T14:19:34+00:00",
-      "views": 5266,
+      "views": 5298,
       "url": "https://www.youtube.com/watch?v=BMaJ_gmxF2E"
     },
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 5432,
+      "views": 5458,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -36,7 +36,7 @@ window.DKRM_VIDEOS = {
       "id": "iafYI9wrhdk",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10",
       "published": "2026-11-26T13:05:20+00:00",
-      "views": 553,
+      "views": 555,
       "url": "https://www.youtube.com/watch?v=iafYI9wrhdk"
     },
     {
@@ -71,7 +71,7 @@ window.DKRM_VIDEOS = {
       "id": "HlPEGfNF31M",
       "title": "CR #6 - ENDURO in NOTTURNA?? w/bro",
       "published": "2025-03-21T06:35:45+00:00",
-      "views": 248,
+      "views": 249,
       "url": "https://www.youtube.com/watch?v=HlPEGfNF31M"
     },
     {
@@ -94,84 +94,84 @@ window.DKRM_VIDEOS = {
       "id": "VKkGIBpzHOc",
       "title": "10 cose che non sapevi sul Marzone 🔥👑",
       "published": "2026-12-11T13:11:02+00:00",
-      "views": 1488,
+      "views": 1985,
       "url": "https://www.youtube.com/shorts/VKkGIBpzHOc"
     },
     {
       "id": "qdrjT_PJllc",
       "title": "10 cose che non sapevi su Blur 🤯✨ #blur #tumblur #lastalla #streamer #kingsleague #shorts #lastalla",
       "published": "2026-12-10T13:00:16+00:00",
-      "views": 1829,
+      "views": 1964,
       "url": "https://www.youtube.com/shorts/qdrjT_PJllc"
     },
     {
       "id": "fPZQMxO5QKc",
       "title": "Lazio capolista a 36 punti. Numeri da record. 🚀 #sslazio #derby #asroma #seriea #campionato",
       "published": "2026-12-09T13:30:37+00:00",
-      "views": 1027,
+      "views": 1034,
       "url": "https://www.youtube.com/shorts/fPZQMxO5QKc"
     },
     {
       "id": "CmousJVGFQ4",
       "title": "14 risultati utili: la Lazio da record! 📊🚀 #seriea #derby #sslazio #asroma #record #shorts",
       "published": "2026-12-09T10:30:26+00:00",
-      "views": 3575,
+      "views": 3646,
       "url": "https://www.youtube.com/shorts/CmousJVGFQ4"
     },
     {
       "id": "jVjCpV39pw4",
       "title": "10 cose che non sapevi su Grenbaud 🤯✨  #grenbaud #sanremogiovani #simoneburatti #streamer",
       "published": "2026-12-08T19:27:24+00:00",
-      "views": 2325,
+      "views": 2352,
       "url": "https://www.youtube.com/shorts/jVjCpV39pw4"
     },
     {
       "id": "_rYMxE7LwBs",
       "title": "Cosa potevi essere Rafa... 💔🇵🇹 #leão #acmilan  #immensamente #perte #trend #shorts",
       "published": "2026-12-07T13:00:31+00:00",
-      "views": 8006,
+      "views": 8031,
       "url": "https://www.youtube.com/shorts/_rYMxE7LwBs"
     },
     {
       "id": "eLMBo24_dDI",
       "title": "Ha segnato Varela 🪄🇵🇹 #ilpancio #varela #monza #como #seriea #trend #calcio #edit #monzacomo",
       "published": "2026-12-06T15:41:21+00:00",
-      "views": 22582,
+      "views": 22729,
       "url": "https://www.youtube.com/shorts/eLMBo24_dDI"
     },
     {
       "id": "vfAWQ_V_Uyo",
       "title": "4-4 #calcio #marza #seriea #frosinone #inter #trending #shorts",
       "published": "2026-12-05T19:38:06+00:00",
-      "views": 7286,
+      "views": 7295,
       "url": "https://www.youtube.com/shorts/vfAWQ_V_Uyo"
     },
     {
       "id": "s5fxeHa1hW8",
       "title": "5 GOL in 9 MINUTI entrando dalla panchina: la follia di Lewandowski 🔥⚽ #shorts",
       "published": "2026-12-05T19:30:17+00:00",
-      "views": 20342,
+      "views": 20386,
       "url": "https://www.youtube.com/shorts/s5fxeHa1hW8"
     },
     {
       "id": "XQhEbp2pKvs",
       "title": "5 cose che non sapevi su Patrizio Official 🤯✨",
       "published": "2026-12-05T16:42:28+00:00",
-      "views": 6619,
+      "views": 6632,
       "url": "https://www.youtube.com/shorts/XQhEbp2pKvs"
     },
     {
       "id": "CX5jZIZyw2A",
       "title": "La punizione di Roberto Carlos che ha fatto impazzire i FISICI 🌀⚽ #shorts",
       "published": "2026-12-05T16:30:16+00:00",
-      "views": 9032,
+      "views": 9054,
       "url": "https://www.youtube.com/shorts/CX5jZIZyw2A"
     },
     {
       "id": "LqYj-MVScRo",
       "title": "10 cose strane su Balotelli che non ti aspetti 🤯⚽ #shorts #balotelli #10cosestrane",
       "published": "2026-12-05T13:35:29+00:00",
-      "views": 30766,
+      "views": 30806,
       "url": "https://www.youtube.com/shorts/LqYj-MVScRo"
     }
   ]
