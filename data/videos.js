@@ -2,7 +2,7 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-13T01:51:04.786Z",
+  "updatedAt": "2026-12-13T08:03:16.557Z",
   "videos": [
     {
       "id": "5vjF5cKQpc0",
@@ -15,14 +15,14 @@ window.DKRM_VIDEOS = {
       "id": "BMaJ_gmxF2E",
       "title": "Ruben Amorim Ha Cambiato Il Milan Per Sempre.",
       "published": "2026-12-06T14:19:34+00:00",
-      "views": 5411,
+      "views": 5445,
       "url": "https://www.youtube.com/watch?v=BMaJ_gmxF2E"
     },
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 5519,
+      "views": 5526,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -94,21 +94,21 @@ window.DKRM_VIDEOS = {
       "id": "Cm4XMai2E0c",
       "title": "10 cose che non sapevi su MikeShowSha 🎮✨#mikeshowsha #youtuber #gta #fifa #shorts #youtubeitalia",
       "published": "2026-12-12T13:28:33+00:00",
-      "views": 1973,
+      "views": 2039,
       "url": "https://www.youtube.com/shorts/Cm4XMai2E0c"
     },
     {
       "id": "VKkGIBpzHOc",
       "title": "10 cose che non sapevi sul Marzone 🔥👑",
       "published": "2026-12-11T13:11:02+00:00",
-      "views": 2485,
+      "views": 2525,
       "url": "https://www.youtube.com/shorts/VKkGIBpzHOc"
     },
     {
       "id": "qdrjT_PJllc",
       "title": "10 cose che non sapevi su Blur 🤯✨ #blur #tumblur #lastalla #streamer #kingsleague #shorts #lastalla",
       "published": "2026-12-10T13:00:16+00:00",
-      "views": 2146,
+      "views": 2153,
       "url": "https://www.youtube.com/shorts/qdrjT_PJllc"
     },
     {
@@ -122,7 +122,7 @@ window.DKRM_VIDEOS = {
       "id": "CmousJVGFQ4",
       "title": "14 risultati utili: la Lazio da record! 📊🚀 #seriea #derby #sslazio #asroma #record #shorts",
       "published": "2026-12-09T10:30:26+00:00",
-      "views": 4078,
+      "views": 4112,
       "url": "https://www.youtube.com/shorts/CmousJVGFQ4"
     },
     {
@@ -136,14 +136,14 @@ window.DKRM_VIDEOS = {
       "id": "_rYMxE7LwBs",
       "title": "Cosa potevi essere Rafa... 💔🇵🇹 #leão #acmilan  #immensamente #perte #trend #shorts",
       "published": "2026-12-07T13:00:31+00:00",
-      "views": 8185,
+      "views": 8187,
       "url": "https://www.youtube.com/shorts/_rYMxE7LwBs"
     },
     {
       "id": "eLMBo24_dDI",
       "title": "Ha segnato Varela 🪄🇵🇹 #ilpancio #varela #monza #como #seriea #trend #calcio #edit #monzacomo",
       "published": "2026-12-06T15:41:21+00:00",
-      "views": 23005,
+      "views": 23006,
       "url": "https://www.youtube.com/shorts/eLMBo24_dDI"
     },
     {
@@ -157,21 +157,21 @@ window.DKRM_VIDEOS = {
       "id": "s5fxeHa1hW8",
       "title": "5 GOL in 9 MINUTI entrando dalla panchina: la follia di Lewandowski 🔥⚽ #shorts",
       "published": "2026-12-05T19:30:17+00:00",
-      "views": 20455,
+      "views": 20460,
       "url": "https://www.youtube.com/shorts/s5fxeHa1hW8"
     },
     {
       "id": "XQhEbp2pKvs",
       "title": "5 cose che non sapevi su Patrizio Official 🤯✨",
       "published": "2026-12-05T16:42:28+00:00",
-      "views": 6791,
+      "views": 6794,
       "url": "https://www.youtube.com/shorts/XQhEbp2pKvs"
     },
     {
       "id": "CX5jZIZyw2A",
       "title": "La punizione di Roberto Carlos che ha fatto impazzire i FISICI 🌀⚽ #shorts",
       "published": "2026-12-05T16:30:16+00:00",
-      "views": 9110,
+      "views": 9111,
       "url": "https://www.youtube.com/shorts/CX5jZIZyw2A"
     }
   ]
