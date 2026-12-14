@@ -2,7 +2,7 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-14T13:59:38.545Z",
+  "updatedAt": "2026-12-14T19:32:37.806Z",
   "videos": [
     {
       "id": "5vjF5cKQpc0",
@@ -15,14 +15,14 @@ window.DKRM_VIDEOS = {
       "id": "BMaJ_gmxF2E",
       "title": "Ruben Amorim Ha Cambiato Il Milan Per Sempre.",
       "published": "2026-12-06T14:19:34+00:00",
-      "views": 5566,
+      "views": 5571,
       "url": "https://www.youtube.com/watch?v=BMaJ_gmxF2E"
     },
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 5585,
+      "views": 5590,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -94,84 +94,84 @@ window.DKRM_VIDEOS = {
       "id": "rj5niYA0C4Q",
       "title": "Cicciogamer E Il Cornetto Alla Nutella 😭🥀#cicciogamer89 #romics2016 #cornetto #pijatelo #shorts",
       "published": "2026-12-14T13:00:18+00:00",
-      "views": 1178,
+      "views": 7569,
       "url": "https://www.youtube.com/shorts/rj5niYA0C4Q"
     },
     {
       "id": "5WO95-rYKok",
       "title": "Il debutto di Messi con l'Argentina? Durò MENO DI UN MINUTO 🟥😢 #shorts",
       "published": "2026-12-13T17:15:22+00:00",
-      "views": 8211,
+      "views": 12145,
       "url": "https://www.youtube.com/shorts/5WO95-rYKok"
     },
     {
       "id": "1WjnjVgrEiE",
       "title": "Sdrumox e la pistacchiosa 🥀😭 #sdrumox #pistacchiosa #croix89 #marcomerrino #shorts #trend",
       "published": "2026-12-13T13:57:45+00:00",
-      "views": 22892,
+      "views": 38993,
       "url": "https://www.youtube.com/shorts/1WjnjVgrEiE"
     },
     {
       "id": "Cm4XMai2E0c",
       "title": "10 cose che non sapevi su MikeShowSha 🎮✨#mikeshowsha #youtuber #gta #fifa #shorts #youtubeitalia",
       "published": "2026-12-12T13:28:33+00:00",
-      "views": 3000,
+      "views": 3225,
       "url": "https://www.youtube.com/shorts/Cm4XMai2E0c"
     },
     {
       "id": "VKkGIBpzHOc",
       "title": "10 cose che non sapevi sul Marzone 🔥👑",
       "published": "2026-12-11T13:11:02+00:00",
-      "views": 2831,
+      "views": 2877,
       "url": "https://www.youtube.com/shorts/VKkGIBpzHOc"
     },
     {
       "id": "qdrjT_PJllc",
       "title": "10 cose che non sapevi su Blur 🤯✨ #blur #tumblur #lastalla #streamer #kingsleague #shorts #lastalla",
       "published": "2026-12-10T13:00:16+00:00",
-      "views": 2368,
+      "views": 2410,
       "url": "https://www.youtube.com/shorts/qdrjT_PJllc"
     },
     {
       "id": "fPZQMxO5QKc",
       "title": "Lazio capolista a 36 punti. Numeri da record. 🚀 #sslazio #derby #asroma #seriea #campionato",
       "published": "2026-12-09T13:30:37+00:00",
-      "views": 1078,
+      "views": 1095,
       "url": "https://www.youtube.com/shorts/fPZQMxO5QKc"
     },
     {
       "id": "CmousJVGFQ4",
       "title": "14 risultati utili: la Lazio da record! 📊🚀 #seriea #derby #sslazio #asroma #record #shorts",
       "published": "2026-12-09T10:30:26+00:00",
-      "views": 4270,
+      "views": 4294,
       "url": "https://www.youtube.com/shorts/CmousJVGFQ4"
     },
     {
       "id": "jVjCpV39pw4",
       "title": "10 cose che non sapevi su Grenbaud 🤯✨  #grenbaud #sanremogiovani #simoneburatti #streamer",
       "published": "2026-12-08T19:27:24+00:00",
-      "views": 2455,
+      "views": 2473,
       "url": "https://www.youtube.com/shorts/jVjCpV39pw4"
     },
     {
       "id": "_rYMxE7LwBs",
       "title": "Cosa potevi essere Rafa... 💔🇵🇹 #leão #acmilan  #immensamente #perte #trend #shorts",
       "published": "2026-12-07T13:00:31+00:00",
-      "views": 8292,
+      "views": 8316,
       "url": "https://www.youtube.com/shorts/_rYMxE7LwBs"
     },
     {
       "id": "eLMBo24_dDI",
       "title": "Ha segnato Varela 🪄🇵🇹 #ilpancio #varela #monza #como #seriea #trend #calcio #edit #monzacomo",
       "published": "2026-12-06T15:41:21+00:00",
-      "views": 23396,
+      "views": 23861,
       "url": "https://www.youtube.com/shorts/eLMBo24_dDI"
     },
     {
       "id": "vfAWQ_V_Uyo",
       "title": "4-4 #calcio #marza #seriea #frosinone #inter #trending #shorts",
       "published": "2026-12-05T19:38:06+00:00",
-      "views": 7346,
+      "views": 7361,
       "url": "https://www.youtube.com/shorts/vfAWQ_V_Uyo"
     }
   ]
