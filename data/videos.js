@@ -2,48 +2,48 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-15T01:46:39.882Z",
+  "updatedAt": "2026-12-15T08:00:47.798Z",
   "videos": [
     {
       "id": "5vjF5cKQpc0",
       "title": "Lo Scudetto Si Decide A Roma.",
       "published": "2026-12-08T13:00:04+00:00",
-      "views": 448,
+      "views": 449,
       "url": "https://www.youtube.com/watch?v=5vjF5cKQpc0"
     },
     {
       "id": "BMaJ_gmxF2E",
       "title": "Ruben Amorim Ha Cambiato Il Milan Per Sempre.",
       "published": "2026-12-06T14:19:34+00:00",
-      "views": 5574,
+      "views": 5577,
       "url": "https://www.youtube.com/watch?v=BMaJ_gmxF2E"
     },
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 5599,
+      "views": 5601,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
       "id": "zYXTg08r1vs",
       "title": "Il Sistema Nascosto Che Muove il Calcio (e Ti Fa Pagare)",
       "published": "2026-11-27T16:32:07+00:00",
-      "views": 160,
+      "views": 161,
       "url": "https://www.youtube.com/watch?v=zYXTg08r1vs"
     },
     {
       "id": "iafYI9wrhdk",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10",
       "published": "2026-11-26T13:05:20+00:00",
-      "views": 567,
+      "views": 568,
       "url": "https://www.youtube.com/watch?v=iafYI9wrhdk"
     },
     {
       "id": "Fm1SYSZiF1Q",
       "title": "CR #9 - DISASTRO IN PISTA: CI SIAMO SCHIANTATI? 😱 ( FINITO MALE)",
       "published": "2026-01-06T01:34:43+00:00",
-      "views": 997,
+      "views": 998,
       "url": "https://www.youtube.com/watch?v=Fm1SYSZiF1Q"
     },
     {
@@ -94,35 +94,35 @@ window.DKRM_VIDEOS = {
       "id": "rj5niYA0C4Q",
       "title": "Cicciogamer E Il Cornetto Alla Nutella 😭🥀#cicciogamer89 #romics2016 #cornetto #pijatelo #shorts",
       "published": "2026-12-14T13:00:18+00:00",
-      "views": 33258,
+      "views": 33859,
       "url": "https://www.youtube.com/shorts/rj5niYA0C4Q"
     },
     {
       "id": "5WO95-rYKok",
       "title": "Il debutto di Messi con l'Argentina? Durò MENO DI UN MINUTO 🟥😢 #shorts",
       "published": "2026-12-13T17:15:22+00:00",
-      "views": 14665,
+      "views": 14785,
       "url": "https://www.youtube.com/shorts/5WO95-rYKok"
     },
     {
       "id": "1WjnjVgrEiE",
       "title": "Sdrumox e la pistacchiosa 🥀😭 #sdrumox #pistacchiosa #croix89 #marcomerrino #shorts #trend",
       "published": "2026-12-13T13:57:45+00:00",
-      "views": 43155,
+      "views": 43615,
       "url": "https://www.youtube.com/shorts/1WjnjVgrEiE"
     },
     {
       "id": "Cm4XMai2E0c",
       "title": "10 cose che non sapevi su MikeShowSha 🎮✨#mikeshowsha #youtuber #gta #fifa #shorts #youtubeitalia",
       "published": "2026-12-12T13:28:33+00:00",
-      "views": 3514,
+      "views": 3545,
       "url": "https://www.youtube.com/shorts/Cm4XMai2E0c"
     },
     {
       "id": "VKkGIBpzHOc",
       "title": "10 cose che non sapevi sul Marzone 🔥👑",
       "published": "2026-12-11T13:11:02+00:00",
-      "views": 2950,
+      "views": 2956,
       "url": "https://www.youtube.com/shorts/VKkGIBpzHOc"
     },
     {
@@ -143,7 +143,7 @@ window.DKRM_VIDEOS = {
       "id": "CmousJVGFQ4",
       "title": "14 risultati utili: la Lazio da record! 📊🚀 #seriea #derby #sslazio #asroma #record #shorts",
       "published": "2026-12-09T10:30:26+00:00",
-      "views": 4322,
+      "views": 4323,
       "url": "https://www.youtube.com/shorts/CmousJVGFQ4"
     },
     {
@@ -157,14 +157,14 @@ window.DKRM_VIDEOS = {
       "id": "_rYMxE7LwBs",
       "title": "Cosa potevi essere Rafa... 💔🇵🇹 #leão #acmilan  #immensamente #perte #trend #shorts",
       "published": "2026-12-07T13:00:31+00:00",
-      "views": 8353,
+      "views": 8354,
       "url": "https://www.youtube.com/shorts/_rYMxE7LwBs"
     },
     {
       "id": "eLMBo24_dDI",
       "title": "Ha segnato Varela 🪄🇵🇹 #ilpancio #varela #monza #como #seriea #trend #calcio #edit #monzacomo",
       "published": "2026-12-06T15:41:21+00:00",
-      "views": 25008,
+      "views": 25033,
       "url": "https://www.youtube.com/shorts/eLMBo24_dDI"
     },
     {
