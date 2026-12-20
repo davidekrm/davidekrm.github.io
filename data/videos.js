@@ -2,27 +2,27 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-20T00:59:44.734Z",
+  "updatedAt": "2026-12-20T12:55:00.768Z",
   "videos": [
     {
       "id": "5vjF5cKQpc0",
       "title": "Lo Scudetto Si Decide A Roma.",
       "published": "2026-12-08T13:00:04+00:00",
-      "views": 458,
+      "views": 459,
       "url": "https://www.youtube.com/watch?v=5vjF5cKQpc0"
     },
     {
       "id": "BMaJ_gmxF2E",
       "title": "Ruben Amorim Ha Cambiato Il Milan Per Sempre.",
       "published": "2026-12-06T14:19:34+00:00",
-      "views": 5748,
+      "views": 5777,
       "url": "https://www.youtube.com/watch?v=BMaJ_gmxF2E"
     },
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 5760,
+      "views": 5770,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -36,7 +36,7 @@ window.DKRM_VIDEOS = {
       "id": "iafYI9wrhdk",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10",
       "published": "2026-11-26T13:05:20+00:00",
-      "views": 590,
+      "views": 591,
       "url": "https://www.youtube.com/watch?v=iafYI9wrhdk"
     },
     {
@@ -94,56 +94,56 @@ window.DKRM_VIDEOS = {
       "id": "bnHYYKkgAjM",
       "title": "Dexter e CR7 🐐🔥 #dexter #cr7 #shorts #cristianoronaldo #youtubeitalia #trend #viral #madrid  #calcio",
       "published": "2026-12-17T13:00:37+00:00",
-      "views": 1470,
+      "views": 1492,
       "url": "https://www.youtube.com/shorts/bnHYYKkgAjM"
     },
     {
       "id": "p0LWT7QMhgI",
       "title": "Kazuosan e l'ultimo tiro 😭🥀 #kazuosan #tiro #k2 #newyork #shorts #trend #meme #salerno #centralpark",
       "published": "2026-12-16T13:00:33+00:00",
-      "views": 10878,
+      "views": 11004,
       "url": "https://www.youtube.com/shorts/p0LWT7QMhgI"
     },
     {
       "id": "RXX0B1sNYiI",
       "title": "Mario Roggero e il grilletto facile 😭🥀 #roggero #sparatoria #trend #shorts #italia #grazia #meme",
       "published": "2026-12-15T13:00:17+00:00",
-      "views": 85695,
+      "views": 86855,
       "url": "https://www.youtube.com/shorts/RXX0B1sNYiI"
     },
     {
       "id": "rj5niYA0C4Q",
       "title": "Cicciogamer E Il Cornetto Alla Nutella 😭🥀#cicciogamer89 #romics2016 #cornetto #pijatelo #shorts",
       "published": "2026-12-14T13:00:18+00:00",
-      "views": 57206,
+      "views": 57250,
       "url": "https://www.youtube.com/shorts/rj5niYA0C4Q"
     },
     {
       "id": "5WO95-rYKok",
       "title": "Il debutto di Messi con l'Argentina? Durò MENO DI UN MINUTO 🟥😢 #shorts",
       "published": "2026-12-13T17:15:22+00:00",
-      "views": 18494,
+      "views": 18537,
       "url": "https://www.youtube.com/shorts/5WO95-rYKok"
     },
     {
       "id": "1WjnjVgrEiE",
       "title": "Sdrumox e la pistacchiosa 🥀😭 #sdrumox #pistacchiosa #croix89 #marcomerrino #shorts #trend",
       "published": "2026-12-13T13:57:45+00:00",
-      "views": 67283,
+      "views": 67465,
       "url": "https://www.youtube.com/shorts/1WjnjVgrEiE"
     },
     {
       "id": "Cm4XMai2E0c",
       "title": "10 cose che non sapevi su MikeShowSha 🎮✨#mikeshowsha #youtuber #gta #fifa #shorts #youtubeitalia",
       "published": "2026-12-12T13:28:33+00:00",
-      "views": 4915,
+      "views": 4980,
       "url": "https://www.youtube.com/shorts/Cm4XMai2E0c"
     },
     {
       "id": "VKkGIBpzHOc",
       "title": "10 cose che non sapevi sul Marzone 🔥👑",
       "published": "2026-12-11T13:11:02+00:00",
-      "views": 3206,
+      "views": 3207,
       "url": "https://www.youtube.com/shorts/VKkGIBpzHOc"
     },
     {
@@ -171,7 +171,7 @@ window.DKRM_VIDEOS = {
       "id": "jVjCpV39pw4",
       "title": "10 cose che non sapevi su Grenbaud 🤯✨  #grenbaud #sanremogiovani #simoneburatti #streamer",
       "published": "2026-12-08T19:27:24+00:00",
-      "views": 2610,
+      "views": 2611,
       "url": "https://www.youtube.com/shorts/jVjCpV39pw4"
     }
   ]
