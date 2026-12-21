@@ -2,7 +2,7 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-21T13:06:00.599Z",
+  "updatedAt": "2026-12-21T18:54:55.840Z",
   "videos": [
     {
       "id": "5vjF5cKQpc0",
@@ -15,14 +15,14 @@ window.DKRM_VIDEOS = {
       "id": "BMaJ_gmxF2E",
       "title": "Ruben Amorim Ha Cambiato Il Milan Per Sempre.",
       "published": "2026-12-06T14:19:34+00:00",
-      "views": 5806,
+      "views": 5809,
       "url": "https://www.youtube.com/watch?v=BMaJ_gmxF2E"
     },
     {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 5795,
+      "views": 5805,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -36,7 +36,7 @@ window.DKRM_VIDEOS = {
       "id": "iafYI9wrhdk",
       "title": "Perché il Calcio Moderno Ha Ucciso il Numero 10",
       "published": "2026-11-26T13:05:20+00:00",
-      "views": 593,
+      "views": 596,
       "url": "https://www.youtube.com/watch?v=iafYI9wrhdk"
     },
     {
@@ -94,84 +94,84 @@ window.DKRM_VIDEOS = {
       "id": "j0dk9N33iaw",
       "title": "@emanuelepuligaa e la notte a Milano Centrale 😭🥀 #nonmanu #milanocentrale #shorts #trend #meme",
       "published": "2026-12-20T13:00:36+00:00",
-      "views": 2842,
+      "views": 3367,
       "url": "https://www.youtube.com/shorts/j0dk9N33iaw"
     },
     {
       "id": "bnHYYKkgAjM",
       "title": "Dexter e CR7 🐐🔥 #dexter #cr7 #shorts #cristianoronaldo #youtubeitalia #trend #viral #madrid  #calcio",
       "published": "2026-12-17T13:00:37+00:00",
-      "views": 1544,
+      "views": 1547,
       "url": "https://www.youtube.com/shorts/bnHYYKkgAjM"
     },
     {
       "id": "p0LWT7QMhgI",
       "title": "Kazuosan e l'ultimo tiro 😭🥀 #kazuosan #tiro #k2 #newyork #shorts #trend #meme #salerno #centralpark",
       "published": "2026-12-16T13:00:33+00:00",
-      "views": 11147,
+      "views": 11182,
       "url": "https://www.youtube.com/shorts/p0LWT7QMhgI"
     },
     {
       "id": "RXX0B1sNYiI",
       "title": "Mario Roggero e il grilletto facile 😭🥀 #roggero #sparatoria #trend #shorts #italia #grazia #meme",
       "published": "2026-12-15T13:00:17+00:00",
-      "views": 88117,
+      "views": 88236,
       "url": "https://www.youtube.com/shorts/RXX0B1sNYiI"
     },
     {
       "id": "rj5niYA0C4Q",
       "title": "Cicciogamer E Il Cornetto Alla Nutella 😭🥀#cicciogamer89 #romics2016 #cornetto #pijatelo #shorts",
       "published": "2026-12-14T13:00:18+00:00",
-      "views": 57454,
+      "views": 57494,
       "url": "https://www.youtube.com/shorts/rj5niYA0C4Q"
     },
     {
       "id": "5WO95-rYKok",
       "title": "Il debutto di Messi con l'Argentina? Durò MENO DI UN MINUTO 🟥😢 #shorts",
       "published": "2026-12-13T17:15:22+00:00",
-      "views": 18665,
+      "views": 18684,
       "url": "https://www.youtube.com/shorts/5WO95-rYKok"
     },
     {
       "id": "1WjnjVgrEiE",
       "title": "Sdrumox e la pistacchiosa 🥀😭 #sdrumox #pistacchiosa #croix89 #marcomerrino #shorts #trend",
       "published": "2026-12-13T13:57:45+00:00",
-      "views": 67739,
+      "views": 67822,
       "url": "https://www.youtube.com/shorts/1WjnjVgrEiE"
     },
     {
       "id": "Cm4XMai2E0c",
       "title": "10 cose che non sapevi su MikeShowSha 🎮✨#mikeshowsha #youtuber #gta #fifa #shorts #youtubeitalia",
       "published": "2026-12-12T13:28:33+00:00",
-      "views": 5305,
+      "views": 5352,
       "url": "https://www.youtube.com/shorts/Cm4XMai2E0c"
     },
     {
       "id": "VKkGIBpzHOc",
       "title": "10 cose che non sapevi sul Marzone 🔥👑",
       "published": "2026-12-11T13:11:02+00:00",
-      "views": 3230,
+      "views": 3236,
       "url": "https://www.youtube.com/shorts/VKkGIBpzHOc"
     },
     {
       "id": "qdrjT_PJllc",
       "title": "10 cose che non sapevi su Blur 🤯✨ #blur #tumblur #lastalla #streamer #kingsleague #shorts #lastalla",
       "published": "2026-12-10T13:00:16+00:00",
-      "views": 2638,
+      "views": 2641,
       "url": "https://www.youtube.com/shorts/qdrjT_PJllc"
     },
     {
       "id": "fPZQMxO5QKc",
       "title": "Lazio capolista a 36 punti. Numeri da record. 🚀 #sslazio #derby #asroma #seriea #campionato",
       "published": "2026-12-09T13:30:37+00:00",
-      "views": 1278,
+      "views": 1280,
       "url": "https://www.youtube.com/shorts/fPZQMxO5QKc"
     },
     {
       "id": "CmousJVGFQ4",
       "title": "14 risultati utili: la Lazio da record! 📊🚀 #seriea #derby #sslazio #asroma #record #shorts",
       "published": "2026-12-09T10:30:26+00:00",
-      "views": 4458,
+      "views": 4461,
       "url": "https://www.youtube.com/shorts/CmousJVGFQ4"
     }
   ]
