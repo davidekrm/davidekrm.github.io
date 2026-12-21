@@ -2,7 +2,7 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-21T01:33:47.577Z",
+  "updatedAt": "2026-12-21T13:06:00.599Z",
   "videos": [
     {
       "id": "5vjF5cKQpc0",
@@ -29,7 +29,7 @@ window.DKRM_VIDEOS = {
       "id": "zYXTg08r1vs",
       "title": "Il Sistema Nascosto Che Muove il Calcio (e Ti Fa Pagare)",
       "published": "2026-11-27T16:32:07+00:00",
-      "views": 162,
+      "views": 163,
       "url": "https://www.youtube.com/watch?v=zYXTg08r1vs"
     },
     {
@@ -94,70 +94,70 @@ window.DKRM_VIDEOS = {
       "id": "j0dk9N33iaw",
       "title": "@emanuelepuligaa e la notte a Milano Centrale 😭🥀 #nonmanu #milanocentrale #shorts #trend #meme",
       "published": "2026-12-20T13:00:36+00:00",
-      "views": 2368,
+      "views": 2842,
       "url": "https://www.youtube.com/shorts/j0dk9N33iaw"
     },
     {
       "id": "bnHYYKkgAjM",
       "title": "Dexter e CR7 🐐🔥 #dexter #cr7 #shorts #cristianoronaldo #youtubeitalia #trend #viral #madrid  #calcio",
       "published": "2026-12-17T13:00:37+00:00",
-      "views": 1532,
+      "views": 1544,
       "url": "https://www.youtube.com/shorts/bnHYYKkgAjM"
     },
     {
       "id": "p0LWT7QMhgI",
       "title": "Kazuosan e l'ultimo tiro 😭🥀 #kazuosan #tiro #k2 #newyork #shorts #trend #meme #salerno #centralpark",
       "published": "2026-12-16T13:00:33+00:00",
-      "views": 11137,
+      "views": 11147,
       "url": "https://www.youtube.com/shorts/p0LWT7QMhgI"
     },
     {
       "id": "RXX0B1sNYiI",
       "title": "Mario Roggero e il grilletto facile 😭🥀 #roggero #sparatoria #trend #shorts #italia #grazia #meme",
       "published": "2026-12-15T13:00:17+00:00",
-      "views": 87890,
+      "views": 88117,
       "url": "https://www.youtube.com/shorts/RXX0B1sNYiI"
     },
     {
       "id": "rj5niYA0C4Q",
       "title": "Cicciogamer E Il Cornetto Alla Nutella 😭🥀#cicciogamer89 #romics2016 #cornetto #pijatelo #shorts",
       "published": "2026-12-14T13:00:18+00:00",
-      "views": 57442,
+      "views": 57454,
       "url": "https://www.youtube.com/shorts/rj5niYA0C4Q"
     },
     {
       "id": "5WO95-rYKok",
       "title": "Il debutto di Messi con l'Argentina? Durò MENO DI UN MINUTO 🟥😢 #shorts",
       "published": "2026-12-13T17:15:22+00:00",
-      "views": 18660,
+      "views": 18665,
       "url": "https://www.youtube.com/shorts/5WO95-rYKok"
     },
     {
       "id": "1WjnjVgrEiE",
       "title": "Sdrumox e la pistacchiosa 🥀😭 #sdrumox #pistacchiosa #croix89 #marcomerrino #shorts #trend",
       "published": "2026-12-13T13:57:45+00:00",
-      "views": 67722,
+      "views": 67739,
       "url": "https://www.youtube.com/shorts/1WjnjVgrEiE"
     },
     {
       "id": "Cm4XMai2E0c",
       "title": "10 cose che non sapevi su MikeShowSha 🎮✨#mikeshowsha #youtuber #gta #fifa #shorts #youtubeitalia",
       "published": "2026-12-12T13:28:33+00:00",
-      "views": 5289,
+      "views": 5305,
       "url": "https://www.youtube.com/shorts/Cm4XMai2E0c"
     },
     {
       "id": "VKkGIBpzHOc",
       "title": "10 cose che non sapevi sul Marzone 🔥👑",
       "published": "2026-12-11T13:11:02+00:00",
-      "views": 3229,
+      "views": 3230,
       "url": "https://www.youtube.com/shorts/VKkGIBpzHOc"
     },
     {
       "id": "qdrjT_PJllc",
       "title": "10 cose che non sapevi su Blur 🤯✨ #blur #tumblur #lastalla #streamer #kingsleague #shorts #lastalla",
       "published": "2026-12-10T13:00:16+00:00",
-      "views": 2637,
+      "views": 2638,
       "url": "https://www.youtube.com/shorts/qdrjT_PJllc"
     },
     {
