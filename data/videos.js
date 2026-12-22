@@ -2,13 +2,13 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-22T01:04:46.502Z",
+  "updatedAt": "2026-12-22T13:01:29.870Z",
   "videos": [
     {
       "id": "5vjF5cKQpc0",
       "title": "Lo Scudetto Si Decide A Roma.",
       "published": "2026-12-08T13:00:04+00:00",
-      "views": 463,
+      "views": 464,
       "url": "https://www.youtube.com/watch?v=5vjF5cKQpc0"
     },
     {
@@ -22,7 +22,7 @@ window.DKRM_VIDEOS = {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 5813,
+      "views": 5817,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -91,10 +91,17 @@ window.DKRM_VIDEOS = {
   ],
   "shorts": [
     {
+      "id": "06s59iPNWc4",
+      "title": "St3pNy e il fisco 😭🥀  #st3pny #mates #fisco #youtubeitalia #viralshorts #shorts #trend #meme #prime",
+      "published": "2026-12-22T13:00:03+00:00",
+      "views": null,
+      "url": "https://www.youtube.com/shorts/06s59iPNWc4"
+    },
+    {
       "id": "j0dk9N33iaw",
       "title": "@emanuelepuligaa e la notte a Milano Centrale 😭🥀 #nonmanu #milanocentrale #shorts #trend #meme",
       "published": "2026-12-20T13:00:36+00:00",
-      "views": 3435,
+      "views": 3511,
       "url": "https://www.youtube.com/shorts/j0dk9N33iaw"
     },
     {
@@ -108,42 +115,35 @@ window.DKRM_VIDEOS = {
       "id": "p0LWT7QMhgI",
       "title": "Kazuosan e l'ultimo tiro 😭🥀 #kazuosan #tiro #k2 #newyork #shorts #trend #meme #salerno #centralpark",
       "published": "2026-12-16T13:00:33+00:00",
-      "views": 11204,
+      "views": 11215,
       "url": "https://www.youtube.com/shorts/p0LWT7QMhgI"
     },
     {
       "id": "RXX0B1sNYiI",
       "title": "Mario Roggero e il grilletto facile 😭🥀 #roggero #sparatoria #trend #shorts #italia #grazia #meme",
       "published": "2026-12-15T13:00:17+00:00",
-      "views": 88265,
+      "views": 88298,
       "url": "https://www.youtube.com/shorts/RXX0B1sNYiI"
     },
     {
       "id": "rj5niYA0C4Q",
       "title": "Cicciogamer E Il Cornetto Alla Nutella 😭🥀#cicciogamer89 #romics2016 #cornetto #pijatelo #shorts",
       "published": "2026-12-14T13:00:18+00:00",
-      "views": 57509,
+      "views": 57527,
       "url": "https://www.youtube.com/shorts/rj5niYA0C4Q"
-    },
-    {
-      "id": "5WO95-rYKok",
-      "title": "Il debutto di Messi con l'Argentina? Durò MENO DI UN MINUTO 🟥😢 #shorts",
-      "published": "2026-12-13T17:15:22+00:00",
-      "views": 18697,
-      "url": "https://www.youtube.com/shorts/5WO95-rYKok"
     },
     {
       "id": "1WjnjVgrEiE",
       "title": "Sdrumox e la pistacchiosa 🥀😭 #sdrumox #pistacchiosa #croix89 #marcomerrino #shorts #trend",
       "published": "2026-12-13T13:57:45+00:00",
-      "views": 67965,
+      "views": 67987,
       "url": "https://www.youtube.com/shorts/1WjnjVgrEiE"
     },
     {
       "id": "Cm4XMai2E0c",
       "title": "10 cose che non sapevi su MikeShowSha 🎮✨#mikeshowsha #youtuber #gta #fifa #shorts #youtubeitalia",
       "published": "2026-12-12T13:28:33+00:00",
-      "views": 5398,
+      "views": 5411,
       "url": "https://www.youtube.com/shorts/Cm4XMai2E0c"
     },
     {
@@ -161,18 +161,18 @@ window.DKRM_VIDEOS = {
       "url": "https://www.youtube.com/shorts/qdrjT_PJllc"
     },
     {
-      "id": "fPZQMxO5QKc",
-      "title": "Lazio capolista a 36 punti. Numeri da record. 🚀 #sslazio #derby #asroma #seriea #campionato",
-      "published": "2026-12-09T13:30:37+00:00",
-      "views": 1280,
-      "url": "https://www.youtube.com/shorts/fPZQMxO5QKc"
+      "id": "jVjCpV39pw4",
+      "title": "10 cose che non sapevi su Grenbaud 🤯✨  #grenbaud #sanremogiovani #simoneburatti #streamer",
+      "published": "2026-12-08T19:27:24+00:00",
+      "views": 2627,
+      "url": "https://www.youtube.com/shorts/jVjCpV39pw4"
     },
     {
-      "id": "CmousJVGFQ4",
-      "title": "14 risultati utili: la Lazio da record! 📊🚀 #seriea #derby #sslazio #asroma #record #shorts",
-      "published": "2026-12-09T10:30:26+00:00",
-      "views": 4462,
-      "url": "https://www.youtube.com/shorts/CmousJVGFQ4"
+      "id": "rlVesVHQcrU",
+      "title": "Barcellona-PSG 6-1: l'esultanza fu registrata dai SISMOGRAFI 🌋⚽ #shorts",
+      "published": "2026-11-29T16:30:16+00:00",
+      "views": 139802,
+      "url": "https://www.youtube.com/shorts/rlVesVHQcrU"
     }
   ]
 };
