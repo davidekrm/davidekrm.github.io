@@ -2,13 +2,13 @@
 window.DKRM_VIDEOS = {
   "channelId": "UCid0xD7r9LCawptjKSV2HQQ",
   "handle": "davidekrm",
-  "updatedAt": "2026-12-27T18:48:56.078Z",
+  "updatedAt": "2026-12-28T01:13:47.036Z",
   "videos": [
     {
       "id": "5vjF5cKQpc0",
       "title": "Lo Scudetto Si Decide A Roma.",
       "published": "2026-12-08T13:00:04+00:00",
-      "views": 467,
+      "views": 468,
       "url": "https://www.youtube.com/watch?v=5vjF5cKQpc0"
     },
     {
@@ -22,7 +22,7 @@ window.DKRM_VIDEOS = {
       "id": "41VjqUl4kBE",
       "title": "La Juventus è Morta.",
       "published": "2026-11-30T20:17:43+00:00",
-      "views": 5878,
+      "views": 5881,
       "url": "https://www.youtube.com/watch?v=41VjqUl4kBE"
     },
     {
@@ -94,84 +94,84 @@ window.DKRM_VIDEOS = {
       "id": "K73nIMIB_44",
       "title": "Hai pagato dodici mesi per andarci tre volte 🏋️💸",
       "published": "2026-12-27T13:00:02+00:00",
-      "views": 1043,
+      "views": 1186,
       "url": "https://www.youtube.com/shorts/K73nIMIB_44"
     },
     {
       "id": "Akts_BCkLWg",
       "title": "Sono le 13, sei già ubriaco e da qui non esce nessuno 🎄🥴  #natale #pranzo #nonna #shorts #viral",
       "published": "2026-12-25T11:00:27+00:00",
-      "views": 3734,
+      "views": 3821,
       "url": "https://www.youtube.com/shorts/Akts_BCkLWg"
     },
     {
       "id": "O12TZEa1ZYE",
       "title": "Perché è orribile organizzare Capodanno (se hai questi amici) #shorts #capodanno #amici #viral",
       "published": "2026-12-24T13:00:06+00:00",
-      "views": 2126,
+      "views": 2140,
       "url": "https://www.youtube.com/shorts/O12TZEa1ZYE"
     },
     {
       "id": "PPoSzAnKByU",
       "title": "Luis Sal e Fedez a Muschio selvaggio😭🥀 #luissal #fedez #muschioselvaggio #tribunale #pulppodcast",
       "published": "2026-12-23T13:31:01+00:00",
-      "views": 8456,
+      "views": 9416,
       "url": "https://www.youtube.com/shorts/PPoSzAnKByU"
     },
     {
       "id": "06s59iPNWc4",
       "title": "St3pNy e il fisco 😭🥀  #st3pny #mates #fisco #youtubeitalia #viralshorts #shorts #trend #meme #prime",
       "published": "2026-12-22T13:00:03+00:00",
-      "views": 2129,
+      "views": 2134,
       "url": "https://www.youtube.com/shorts/06s59iPNWc4"
     },
     {
       "id": "j0dk9N33iaw",
       "title": "@emanuelepuligaa e la notte a Milano Centrale 😭🥀 #nonmanu #milanocentrale #shorts #trend #meme",
       "published": "2026-12-20T13:00:36+00:00",
-      "views": 3880,
+      "views": 3884,
       "url": "https://www.youtube.com/shorts/j0dk9N33iaw"
     },
     {
       "id": "bnHYYKkgAjM",
       "title": "Dexter e CR7 🐐🔥 #dexter #cr7 #shorts #cristianoronaldo #youtubeitalia #trend #viral #madrid  #calcio",
       "published": "2026-12-17T13:00:37+00:00",
-      "views": 1607,
+      "views": 1609,
       "url": "https://www.youtube.com/shorts/bnHYYKkgAjM"
     },
     {
       "id": "p0LWT7QMhgI",
       "title": "Kazuosan e l'ultimo tiro 😭🥀 #kazuosan #tiro #k2 #newyork #shorts #trend #meme #salerno #centralpark",
       "published": "2026-12-16T13:00:33+00:00",
-      "views": 11407,
+      "views": 11415,
       "url": "https://www.youtube.com/shorts/p0LWT7QMhgI"
     },
     {
       "id": "RXX0B1sNYiI",
       "title": "Mario Roggero e il grilletto facile 😭🥀 #roggero #sparatoria #trend #shorts #italia #grazia #meme",
       "published": "2026-12-15T13:00:17+00:00",
-      "views": 88732,
+      "views": 88738,
       "url": "https://www.youtube.com/shorts/RXX0B1sNYiI"
     },
     {
       "id": "rj5niYA0C4Q",
       "title": "Cicciogamer E Il Cornetto Alla Nutella 😭🥀#cicciogamer89 #romics2016 #cornetto #pijatelo #shorts",
       "published": "2026-12-14T13:00:18+00:00",
-      "views": 57935,
+      "views": 57958,
       "url": "https://www.youtube.com/shorts/rj5niYA0C4Q"
     },
     {
       "id": "1WjnjVgrEiE",
       "title": "Sdrumox e la pistacchiosa 🥀😭 #sdrumox #pistacchiosa #croix89 #marcomerrino #shorts #trend",
       "published": "2026-12-13T13:57:45+00:00",
-      "views": 69268,
+      "views": 69353,
       "url": "https://www.youtube.com/shorts/1WjnjVgrEiE"
     },
     {
       "id": "Cm4XMai2E0c",
       "title": "10 cose che non sapevi su MikeShowSha 🎮✨#mikeshowsha #youtuber #gta #fifa #shorts #youtubeitalia",
       "published": "2026-12-12T13:28:33+00:00",
-      "views": 6211,
+      "views": 6262,
       "url": "https://www.youtube.com/shorts/Cm4XMai2E0c"
     }
   ]
